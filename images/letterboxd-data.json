@@ -6,7 +6,7 @@
     2026,
     2025
   ],
-  "generatedAt": "2026-11-28T06:57:56.969Z",
+  "generatedAt": "2026-11-29T06:24:12.545Z",
   "meta": {
     "weekStart": "sunday",
     "minYear": 2025,
@@ -24523,49 +24523,49 @@
     }
   ],
   "onThisDay": {
-    "date": "2026-11-28",
+    "date": "2026-11-29",
     "films": [
       {
-        "date": "2025-11-28",
-        "title": "Bad Santa",
-        "year": "2003",
-        "rating": 3,
-        "rewatch": true,
-        "liked": false,
-        "url": "https://letterboxd.com/nichtlegacy/film/bad-santa/1/",
-        "reviewed": false,
-        "reviewUrl": null,
-        "filmUid": "film:46502",
-        "lid": "1WYk",
-        "slug": "bad-santa"
-      },
-      {
-        "date": "2025-11-28",
-        "title": "Half Baked",
+        "date": "2025-11-29",
+        "title": "The Big Lebowski",
         "year": "1998",
         "rating": 4.5,
         "rewatch": true,
         "liked": false,
-        "url": "https://letterboxd.com/nichtlegacy/film/half-baked/4/",
+        "url": "https://letterboxd.com/nichtlegacy/film/the-big-lebowski/5/",
         "reviewed": false,
         "reviewUrl": null,
-        "filmUid": "film:47108",
-        "lid": "1Yy4",
-        "slug": "half-baked"
+        "filmUid": "film:51935",
+        "lid": "2b6C",
+        "slug": "the-big-lebowski"
       },
       {
-        "date": "2024-11-28",
-        "title": "Dumb and Dumber",
-        "year": "1994",
-        "rating": 3.5,
+        "date": "2024-11-29",
+        "title": "Van Wilder 2: The Rise of Taj",
+        "year": "2006",
+        "rating": 2,
         "rewatch": false,
         "liked": false,
-        "url": "https://letterboxd.com/nichtlegacy/film/dumb-and-dumber/",
+        "url": "https://letterboxd.com/nichtlegacy/film/van-wilder-2-the-rise-of-taj/",
         "reviewed": false,
         "reviewUrl": null,
-        "filmUid": "film:47705",
-        "lid": "206m",
-        "slug": "dumb-and-dumber"
+        "filmUid": "film:46610",
+        "lid": "1XfK",
+        "slug": "van-wilder-2-the-rise-of-taj"
+      },
+      {
+        "date": "2024-11-29",
+        "title": "National Lampoon's Van Wilder",
+        "year": "2002",
+        "rating": 2.5,
+        "rewatch": false,
+        "liked": false,
+        "url": "https://letterboxd.com/nichtlegacy/film/national-lampoons-van-wilder/",
+        "reviewed": false,
+        "reviewUrl": null,
+        "filmUid": "film:45290",
+        "lid": "1TOQ",
+        "slug": "national-lampoons-van-wilder"
       }
     ]
   },
