@@ -6,7 +6,7 @@
     2026,
     2025
   ],
-  "generatedAt": "2026-11-30T07:04:24.242Z",
+  "generatedAt": "2026-12-01T15:02:45.076Z",
   "meta": {
     "weekStart": "sunday",
     "minYear": 2025,
@@ -24523,49 +24523,21 @@
     }
   ],
   "onThisDay": {
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "films": [
       {
-        "date": "2024-11-30",
-        "title": "Freddy Got Fingered",
-        "year": "2001",
-        "rating": 2.5,
-        "rewatch": false,
-        "liked": false,
-        "url": "https://letterboxd.com/nichtlegacy/film/freddy-got-fingered/",
-        "reviewed": false,
-        "reviewUrl": null,
-        "filmUid": "film:44084",
-        "lid": "1QGk",
-        "slug": "freddy-got-fingered"
-      },
-      {
-        "date": "2024-11-30",
-        "title": "Friday",
-        "year": "1995",
-        "rating": 3.5,
-        "rewatch": false,
-        "liked": false,
-        "url": "https://letterboxd.com/nichtlegacy/film/friday/1/",
-        "reviewed": false,
-        "reviewUrl": null,
-        "filmUid": "film:46040",
-        "lid": "1VLO",
-        "slug": "friday"
-      },
-      {
-        "date": "2024-11-30",
-        "title": "Super Troopers",
-        "year": "2001",
+        "date": "2024-12-01",
+        "title": "Dude, Where's My Car?",
+        "year": "2000",
         "rating": 3,
-        "rewatch": false,
+        "rewatch": true,
         "liked": false,
-        "url": "https://letterboxd.com/nichtlegacy/film/super-troopers/",
+        "url": "https://letterboxd.com/nichtlegacy/film/dude-wheres-my-car/",
         "reviewed": false,
         "reviewUrl": null,
-        "filmUid": "film:24933",
-        "lid": "12Rs",
-        "slug": "super-troopers"
+        "filmUid": "film:47562",
+        "lid": "1ZJi",
+        "slug": "dude-wheres-my-car"
       }
     ]
   },
