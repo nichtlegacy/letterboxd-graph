@@ -6,7 +6,7 @@
     2026,
     2025
   ],
-  "generatedAt": "2026-12-01T15:02:45.076Z",
+  "generatedAt": "2026-12-02T20:45:48.297Z",
   "meta": {
     "weekStart": "sunday",
     "minYear": 2025,
@@ -24523,21 +24523,21 @@
     }
   ],
   "onThisDay": {
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "films": [
       {
-        "date": "2024-12-01",
-        "title": "Dude, Where's My Car?",
-        "year": "2000",
-        "rating": 3,
-        "rewatch": true,
+        "date": "2023-12-02",
+        "title": "A Very Harold & Kumar Christmas",
+        "year": "2011",
+        "rating": 2.5,
+        "rewatch": false,
         "liked": false,
-        "url": "https://letterboxd.com/nichtlegacy/film/dude-wheres-my-car/",
+        "url": "https://letterboxd.com/nichtlegacy/film/a-very-harold-kumar-christmas/",
         "reviewed": false,
         "reviewUrl": null,
-        "filmUid": "film:47562",
-        "lid": "1ZJi",
-        "slug": "dude-wheres-my-car"
+        "filmUid": "film:10675",
+        "lid": "rLM",
+        "slug": "a-very-harold-kumar-christmas"
       }
     ]
   },
