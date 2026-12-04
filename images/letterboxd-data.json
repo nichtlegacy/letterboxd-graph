@@ -6,7 +6,7 @@
     2026,
     2025
   ],
-  "generatedAt": "2026-12-02T20:45:48.297Z",
+  "generatedAt": "2026-12-04T00:28:11.097Z",
   "meta": {
     "weekStart": "sunday",
     "minYear": 2025,
@@ -24523,21 +24523,63 @@
     }
   ],
   "onThisDay": {
-    "date": "2026-12-02",
+    "date": "2026-12-04",
     "films": [
       {
-        "date": "2023-12-02",
-        "title": "A Very Harold & Kumar Christmas",
-        "year": "2011",
+        "date": "2025-12-04",
+        "title": "Elf",
+        "year": "2003",
         "rating": 2.5,
         "rewatch": false,
         "liked": false,
-        "url": "https://letterboxd.com/nichtlegacy/film/a-very-harold-kumar-christmas/",
+        "url": "https://letterboxd.com/nichtlegacy/film/elf/",
         "reviewed": false,
         "reviewUrl": null,
-        "filmUid": "film:10675",
-        "lid": "rLM",
-        "slug": "a-very-harold-kumar-christmas"
+        "filmUid": "film:45959",
+        "lid": "1VyK",
+        "slug": "elf"
+      },
+      {
+        "date": "2025-12-04",
+        "title": "Roofman",
+        "year": "2025",
+        "rating": 3.5,
+        "rewatch": false,
+        "liked": false,
+        "url": "https://letterboxd.com/nichtlegacy/film/roofman/",
+        "reviewed": false,
+        "reviewUrl": null,
+        "filmUid": "film:1125033",
+        "lid": "LcIW",
+        "slug": "roofman"
+      },
+      {
+        "date": "2024-12-04",
+        "title": "Scary Movie 3",
+        "year": "2003",
+        "rating": 2,
+        "rewatch": true,
+        "liked": false,
+        "url": "https://letterboxd.com/nichtlegacy/film/scary-movie-3/",
+        "reviewed": false,
+        "reviewUrl": null,
+        "filmUid": "film:49434",
+        "lid": "24Be",
+        "slug": "scary-movie-3"
+      },
+      {
+        "date": "2024-12-04",
+        "title": "Strange Wilderness",
+        "year": "2008",
+        "rating": 3,
+        "rewatch": false,
+        "liked": false,
+        "url": "https://letterboxd.com/nichtlegacy/film/strange-wilderness/",
+        "reviewed": false,
+        "reviewUrl": null,
+        "filmUid": "film:43253",
+        "lid": "1Owi",
+        "slug": "strange-wilderness"
       }
     ]
   },
