@@ -312,6 +312,12 @@
       "runtime": 100,
       "averageRating": 3.61,
       "fetchedAt": "2026-11-18T06:35:12.156Z"
+    },
+    "https://letterboxd.com/film/meet-the-fockers/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/5/1/4/3/3/51433-meet-the-fockers-0-600-0-900-crop.jpg?v=4fa8b8ae28",
+      "runtime": 115,
+      "averageRating": 3.06,
+      "fetchedAt": "2026-12-05T06:46:56.233Z"
     }
   }
 }

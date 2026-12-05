@@ -6,7 +6,7 @@
     2026,
     2025
   ],
-  "generatedAt": "2026-12-04T00:28:11.097Z",
+  "generatedAt": "2026-12-05T06:46:55.126Z",
   "meta": {
     "weekStart": "sunday",
     "minYear": 2025,
@@ -18,8 +18,8 @@
     "maxCount": 5
   },
   "stats": {
-    "films": 507,
-    "daysActive": 350,
+    "films": 508,
+    "daysActive": 351,
     "streak": 34,
     "streakFilms": 53,
     "rewatches": 84,
@@ -14824,10 +14824,24 @@
       "date": "2026-12-04",
       "week": 100,
       "weekday": 5,
-      "count": 0,
-      "ratingAvg": null,
-      "films": [],
-      "level": 0,
+      "count": 1,
+      "ratingAvg": 2,
+      "films": [
+        {
+          "title": "Meet the Fockers",
+          "year": "2004",
+          "rating": 2,
+          "rewatch": false,
+          "liked": false,
+          "url": "https://letterboxd.com/nichtlegacy/film/meet-the-fockers/",
+          "reviewed": false,
+          "reviewUrl": null,
+          "filmUid": "film:51433",
+          "lid": "29NE",
+          "slug": "meet-the-fockers"
+        }
+      ],
+      "level": 1,
       "inRange": true,
       "url": "https://letterboxd.com/nichtlegacy/diary/films/for/2026/12/04/"
     },
@@ -24520,70 +24534,105 @@
         }
       ],
       "url": "https://letterboxd.com/nichtlegacy/diary/films/for/2026/11/17/"
+    },
+    {
+      "date": "2026-12-04",
+      "count": 1,
+      "ratingAvg": 2,
+      "films": [
+        {
+          "title": "Meet the Fockers",
+          "year": "2004",
+          "rating": 2,
+          "rewatch": false,
+          "liked": false,
+          "url": "https://letterboxd.com/nichtlegacy/film/meet-the-fockers/",
+          "reviewed": false,
+          "reviewUrl": null,
+          "filmUid": "film:51433",
+          "lid": "29NE",
+          "slug": "meet-the-fockers"
+        }
+      ],
+      "url": "https://letterboxd.com/nichtlegacy/diary/films/for/2026/12/04/"
     }
   ],
   "onThisDay": {
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "films": [
       {
-        "date": "2025-12-04",
-        "title": "Elf",
-        "year": "2003",
-        "rating": 2.5,
-        "rewatch": false,
-        "liked": false,
-        "url": "https://letterboxd.com/nichtlegacy/film/elf/",
-        "reviewed": false,
-        "reviewUrl": null,
-        "filmUid": "film:45959",
-        "lid": "1VyK",
-        "slug": "elf"
-      },
-      {
-        "date": "2025-12-04",
-        "title": "Roofman",
-        "year": "2025",
-        "rating": 3.5,
-        "rewatch": false,
-        "liked": false,
-        "url": "https://letterboxd.com/nichtlegacy/film/roofman/",
-        "reviewed": false,
-        "reviewUrl": null,
-        "filmUid": "film:1125033",
-        "lid": "LcIW",
-        "slug": "roofman"
-      },
-      {
-        "date": "2024-12-04",
-        "title": "Scary Movie 3",
-        "year": "2003",
-        "rating": 2,
+        "date": "2025-12-05",
+        "title": "The Night Before",
+        "year": "2015",
+        "rating": 3,
         "rewatch": true,
         "liked": false,
-        "url": "https://letterboxd.com/nichtlegacy/film/scary-movie-3/",
+        "url": "https://letterboxd.com/nichtlegacy/film/the-night-before-2015/",
         "reviewed": false,
         "reviewUrl": null,
-        "filmUid": "film:49434",
-        "lid": "24Be",
-        "slug": "scary-movie-3"
+        "filmUid": "film:223398",
+        "lid": "9n9W",
+        "slug": "the-night-before-2015"
       },
       {
-        "date": "2024-12-04",
-        "title": "Strange Wilderness",
-        "year": "2008",
+        "date": "2025-12-05",
+        "title": "Friday After Next",
+        "year": "2002",
         "rating": 3,
         "rewatch": false,
         "liked": false,
-        "url": "https://letterboxd.com/nichtlegacy/film/strange-wilderness/",
+        "url": "https://letterboxd.com/nichtlegacy/film/friday-after-next/",
         "reviewed": false,
         "reviewUrl": null,
-        "filmUid": "film:43253",
-        "lid": "1Owi",
-        "slug": "strange-wilderness"
+        "filmUid": "film:46241",
+        "lid": "1Wie",
+        "slug": "friday-after-next"
+      },
+      {
+        "date": "2024-12-05",
+        "title": "The Girl Next Door",
+        "year": "2004",
+        "rating": 2,
+        "rewatch": false,
+        "liked": false,
+        "url": "https://letterboxd.com/nichtlegacy/film/the-girl-next-door-2004/",
+        "reviewed": false,
+        "reviewUrl": null,
+        "filmUid": "film:46081",
+        "lid": "1VSq",
+        "slug": "the-girl-next-door-2004"
+      },
+      {
+        "date": "2024-12-05",
+        "title": "Meet the Spartans",
+        "year": "2008",
+        "rating": 2.5,
+        "rewatch": false,
+        "liked": false,
+        "url": "https://letterboxd.com/nichtlegacy/film/meet-the-spartans/",
+        "reviewed": false,
+        "reviewUrl": null,
+        "filmUid": "film:48074",
+        "lid": "213S",
+        "slug": "meet-the-spartans"
       }
     ]
   },
   "recent": [
+    {
+      "date": "2026-12-04",
+      "title": "Meet the Fockers",
+      "year": "2004",
+      "rating": 2,
+      "rewatch": false,
+      "liked": false,
+      "url": "https://letterboxd.com/nichtlegacy/film/meet-the-fockers/",
+      "reviewed": false,
+      "reviewUrl": null,
+      "filmUid": "film:51433",
+      "lid": "29NE",
+      "slug": "meet-the-fockers"
+    },
     {
       "date": "2026-11-17",
       "title": "50/50",
@@ -24793,23 +24842,23 @@
       "filmUid": "film:46450",
       "lid": "1WPW",
       "slug": "yes-man"
-    },
-    {
-      "date": "2026-09-19",
-      "title": "Sugar & Spice",
-      "year": "2001",
-      "rating": 3,
-      "rewatch": false,
-      "liked": false,
-      "url": "https://letterboxd.com/nichtlegacy/film/sugar-spice/",
-      "reviewed": false,
-      "reviewUrl": null,
-      "filmUid": "film:41417",
-      "lid": "1JKa",
-      "slug": "sugar-spice"
     }
   ],
   "diary": [
+    {
+      "date": "2026-12-04",
+      "title": "Meet the Fockers",
+      "year": "2004",
+      "rating": 2,
+      "rewatch": false,
+      "liked": false,
+      "url": "https://letterboxd.com/nichtlegacy/film/meet-the-fockers/",
+      "reviewed": false,
+      "reviewUrl": null,
+      "filmUid": "film:51433",
+      "lid": "29NE",
+      "slug": "meet-the-fockers"
+    },
     {
       "date": "2026-11-17",
       "title": "50/50",
@@ -40753,33 +40802,33 @@
     "2026": {
       "scope": "year",
       "films": null,
-      "entries": 104,
-      "distinctFilms": 99,
+      "entries": 105,
+      "distinctFilms": 100,
       "firstEntry": "2026-01-01",
-      "lastEntry": "2026-11-17",
-      "spanDays": 321,
-      "daysActive": 83,
+      "lastEntry": "2026-12-04",
+      "spanDays": 338,
+      "daysActive": 84,
       "multiFilmDays": 14,
       "rewatches": 25,
       "liked": 7,
-      "rated": 104,
+      "rated": 105,
       "releaseBreakdown": {
         "sameYear": 14,
-        "older": 90,
+        "older": 91,
         "other": 0
       },
       "watchBreakdown": {
-        "firstWatches": 79,
+        "firstWatches": 80,
         "rewatches": 25
       },
       "reviewBreakdown": {
         "reviewed": 0,
-        "notReviewed": 104
+        "notReviewed": 105
       },
       "averageRating": 3.2,
-      "perDay": 0.32,
-      "perWeek": 2.3,
-      "perMonth": 9.9,
+      "perDay": 0.31,
+      "perWeek": 2.2,
+      "perMonth": 9.5,
       "streak": {
         "length": 6,
         "startDate": "2026-03-28",
@@ -40798,8 +40847,8 @@
       "perYear": [
         {
           "year": 2026,
-          "films": 104,
-          "days": 83
+          "films": 105,
+          "days": 84
         }
       ],
       "perWeekday": [
@@ -40808,7 +40857,7 @@
         8,
         9,
         10,
-        19,
+        20,
         26
       ],
       "perMonthOfYear": [
@@ -40823,7 +40872,7 @@
         8,
         7,
         3,
-        0
+        1
       ],
       "monthSeries": [
         {
@@ -40869,6 +40918,10 @@
         {
           "month": "2026-11",
           "count": 3
+        },
+        {
+          "month": "2026-12",
+          "count": 1
         }
       ],
       "weekSeries": [
@@ -41164,7 +41217,7 @@
           "week": 49,
           "start": "2026-11-30",
           "end": "2026-12-06",
-          "count": 0
+          "count": 1
         },
         {
           "week": 50,
@@ -41198,7 +41251,7 @@
         },
         {
           "rating": 2,
-          "count": 2
+          "count": 3
         },
         {
           "rating": 2.5,
@@ -41243,7 +41296,7 @@
         {
           "decade": 2000,
           "label": "2000s",
-          "count": 29,
+          "count": 30,
           "averageRating": 3
         },
         {
@@ -41374,52 +41427,52 @@
           "slug": "barbershop"
         },
         {
-          "n": 104,
+          "n": 105,
           "kind": "latest",
-          "date": "2026-11-17",
-          "title": "50/50",
-          "year": "2011",
-          "rating": 3,
-          "url": "https://letterboxd.com/nichtlegacy/film/50-50/",
+          "date": "2026-12-04",
+          "title": "Meet the Fockers",
+          "year": "2004",
+          "rating": 2,
+          "url": "https://letterboxd.com/nichtlegacy/film/meet-the-fockers/",
           "reviewed": false,
           "reviewUrl": null,
-          "filmUid": "film:24177",
-          "lid": "10Tw",
-          "slug": "50-50"
+          "filmUid": "film:51433",
+          "lid": "29NE",
+          "slug": "meet-the-fockers"
         }
       ]
     }
   },
   "allTime": {
     "scope": "all",
-    "films": 800,
-    "entries": 866,
-    "distinctFilms": 746,
+    "films": 801,
+    "entries": 867,
+    "distinctFilms": 747,
     "firstEntry": "2020-07-03",
-    "lastEntry": "2026-11-17",
-    "spanDays": 2329,
-    "daysActive": 630,
+    "lastEntry": "2026-12-04",
+    "spanDays": 2346,
+    "daysActive": 631,
     "multiFilmDays": 178,
     "rewatches": 137,
     "liked": 89,
-    "rated": 866,
+    "rated": 867,
     "releaseBreakdown": {
       "sameYear": 74,
-      "older": 792,
+      "older": 793,
       "other": 0
     },
     "watchBreakdown": {
-      "firstWatches": 729,
+      "firstWatches": 730,
       "rewatches": 137
     },
     "reviewBreakdown": {
       "reviewed": 1,
-      "notReviewed": 865
+      "notReviewed": 866
     },
     "averageRating": 3.3,
     "perDay": 0.37,
     "perWeek": 2.6,
-    "perMonth": 11.3,
+    "perMonth": 11.2,
     "streak": {
       "length": 34,
       "startDate": "2025-01-27",
@@ -41468,8 +41521,8 @@
       },
       {
         "year": 2026,
-        "films": 104,
-        "days": 83
+        "films": 105,
+        "days": 84
       }
     ],
     "perWeekday": [
@@ -41478,7 +41531,7 @@
       107,
       105,
       116,
-      129,
+      130,
       150
     ],
     "perMonthOfYear": [
@@ -41493,7 +41546,7 @@
       57,
       77,
       73,
-      77
+      78
     ],
     "monthSeries": [
       {
@@ -41803,6 +41856,10 @@
       {
         "month": "2026-11",
         "count": 3
+      },
+      {
+        "month": "2026-12",
+        "count": 1
       }
     ],
     "weekSeries": [],
@@ -41817,7 +41874,7 @@
       },
       {
         "rating": 2,
-        "count": 39
+        "count": 40
       },
       {
         "rating": 2.5,
@@ -41872,7 +41929,7 @@
       {
         "decade": 2000,
         "label": "2000s",
-        "count": 310,
+        "count": 311,
         "averageRating": 3
       },
       {
@@ -42769,18 +42826,18 @@
         "slug": "muppets-from-space"
       },
       {
-        "n": 866,
+        "n": 867,
         "kind": "latest",
-        "date": "2026-11-17",
-        "title": "50/50",
-        "year": "2011",
-        "rating": 3,
-        "url": "https://letterboxd.com/nichtlegacy/film/50-50/",
+        "date": "2026-12-04",
+        "title": "Meet the Fockers",
+        "year": "2004",
+        "rating": 2,
+        "url": "https://letterboxd.com/nichtlegacy/film/meet-the-fockers/",
         "reviewed": false,
         "reviewUrl": null,
-        "filmUid": "film:24177",
-        "lid": "10Tw",
-        "slug": "50-50"
+        "filmUid": "film:51433",
+        "lid": "29NE",
+        "slug": "meet-the-fockers"
       }
     ]
   }
