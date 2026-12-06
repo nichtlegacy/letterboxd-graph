@@ -6,7 +6,7 @@
     2026,
     2025
   ],
-  "generatedAt": "2026-12-05T06:46:55.126Z",
+  "generatedAt": "2026-12-06T06:34:41.911Z",
   "meta": {
     "weekStart": "sunday",
     "minYear": 2025,
@@ -18,8 +18,8 @@
     "maxCount": 5
   },
   "stats": {
-    "films": 508,
-    "daysActive": 351,
+    "films": 509,
+    "daysActive": 352,
     "streak": 34,
     "streakFilms": 53,
     "rewatches": 84,
@@ -14849,10 +14849,24 @@
       "date": "2026-12-05",
       "week": 100,
       "weekday": 6,
-      "count": 0,
-      "ratingAvg": null,
-      "films": [],
-      "level": 0,
+      "count": 1,
+      "ratingAvg": 4.5,
+      "films": [
+        {
+          "title": "You Can See Everything",
+          "year": "2026",
+          "rating": 4.5,
+          "rewatch": false,
+          "liked": false,
+          "url": "https://letterboxd.com/nichtlegacy/film/you-can-see-everything/",
+          "reviewed": false,
+          "reviewUrl": null,
+          "filmUid": "film:1629443",
+          "lid": "16mVo",
+          "slug": "you-can-see-everything"
+        }
+      ],
+      "level": 1,
       "inRange": true,
       "url": "https://letterboxd.com/nichtlegacy/diary/films/for/2026/12/05/"
     },
@@ -24555,70 +24569,91 @@
         }
       ],
       "url": "https://letterboxd.com/nichtlegacy/diary/films/for/2026/12/04/"
+    },
+    {
+      "date": "2026-12-05",
+      "count": 1,
+      "ratingAvg": 4.5,
+      "films": [
+        {
+          "title": "You Can See Everything",
+          "year": "2026",
+          "rating": 4.5,
+          "rewatch": false,
+          "liked": false,
+          "url": "https://letterboxd.com/nichtlegacy/film/you-can-see-everything/",
+          "reviewed": false,
+          "reviewUrl": null,
+          "filmUid": "film:1629443",
+          "lid": "16mVo",
+          "slug": "you-can-see-everything"
+        }
+      ],
+      "url": "https://letterboxd.com/nichtlegacy/diary/films/for/2026/12/05/"
     }
   ],
   "onThisDay": {
-    "date": "2026-12-05",
+    "date": "2026-12-06",
     "films": [
       {
-        "date": "2025-12-05",
-        "title": "The Night Before",
-        "year": "2015",
-        "rating": 3,
-        "rewatch": true,
-        "liked": false,
-        "url": "https://letterboxd.com/nichtlegacy/film/the-night-before-2015/",
-        "reviewed": false,
-        "reviewUrl": null,
-        "filmUid": "film:223398",
-        "lid": "9n9W",
-        "slug": "the-night-before-2015"
-      },
-      {
-        "date": "2025-12-05",
-        "title": "Friday After Next",
+        "date": "2025-12-06",
+        "title": "It's a Very Merry Muppet Christmas Movie",
         "year": "2002",
         "rating": 3,
         "rewatch": false,
         "liked": false,
-        "url": "https://letterboxd.com/nichtlegacy/film/friday-after-next/",
+        "url": "https://letterboxd.com/nichtlegacy/film/its-a-very-merry-muppet-christmas-movie/",
         "reviewed": false,
         "reviewUrl": null,
-        "filmUid": "film:46241",
-        "lid": "1Wie",
-        "slug": "friday-after-next"
+        "filmUid": "film:43962",
+        "lid": "1QmE",
+        "slug": "its-a-very-merry-muppet-christmas-movie"
       },
       {
-        "date": "2024-12-05",
-        "title": "The Girl Next Door",
-        "year": "2004",
-        "rating": 2,
+        "date": "2024-12-06",
+        "title": "Up in Smoke",
+        "year": "1978",
+        "rating": 3.5,
         "rewatch": false,
         "liked": false,
-        "url": "https://letterboxd.com/nichtlegacy/film/the-girl-next-door-2004/",
+        "url": "https://letterboxd.com/nichtlegacy/film/up-in-smoke-1978/2/",
         "reviewed": false,
         "reviewUrl": null,
-        "filmUid": "film:46081",
-        "lid": "1VSq",
-        "slug": "the-girl-next-door-2004"
+        "filmUid": "film:45287",
+        "lid": "1TOm",
+        "slug": "up-in-smoke-1978"
       },
       {
-        "date": "2024-12-05",
-        "title": "Meet the Spartans",
-        "year": "2008",
-        "rating": 2.5,
+        "date": "2024-12-06",
+        "title": "Being John Malkovich",
+        "year": "1999",
+        "rating": 3,
         "rewatch": false,
         "liked": false,
-        "url": "https://letterboxd.com/nichtlegacy/film/meet-the-spartans/",
+        "url": "https://letterboxd.com/nichtlegacy/film/being-john-malkovich/",
         "reviewed": false,
         "reviewUrl": null,
-        "filmUid": "film:48074",
-        "lid": "213S",
-        "slug": "meet-the-spartans"
+        "filmUid": "film:51618",
+        "lid": "2ahu",
+        "slug": "being-john-malkovich"
       }
     ]
   },
   "recent": [
+    {
+      "date": "2026-12-05",
+      "title": "You Can See Everything",
+      "year": "2026",
+      "rating": 4.5,
+      "rewatch": false,
+      "liked": false,
+      "url": "https://letterboxd.com/nichtlegacy/film/you-can-see-everything/",
+      "reviewed": false,
+      "reviewUrl": null,
+      "filmUid": "film:1629443",
+      "lid": "16mVo",
+      "slug": "you-can-see-everything"
+    },
     {
       "date": "2026-12-04",
       "title": "Meet the Fockers",
@@ -24828,23 +24863,23 @@
       "filmUid": "film:1058132",
       "lid": "IoGs",
       "slug": "crime-101"
-    },
-    {
-      "date": "2026-09-19",
-      "title": "Yes Man",
-      "year": "2008",
-      "rating": 3,
-      "rewatch": false,
-      "liked": false,
-      "url": "https://letterboxd.com/nichtlegacy/film/yes-man/",
-      "reviewed": false,
-      "reviewUrl": null,
-      "filmUid": "film:46450",
-      "lid": "1WPW",
-      "slug": "yes-man"
     }
   ],
   "diary": [
+    {
+      "date": "2026-12-05",
+      "title": "You Can See Everything",
+      "year": "2026",
+      "rating": 4.5,
+      "rewatch": false,
+      "liked": false,
+      "url": "https://letterboxd.com/nichtlegacy/film/you-can-see-everything/",
+      "reviewed": false,
+      "reviewUrl": null,
+      "filmUid": "film:1629443",
+      "lid": "16mVo",
+      "slug": "you-can-see-everything"
+    },
     {
       "date": "2026-12-04",
       "title": "Meet the Fockers",
@@ -40802,28 +40837,28 @@
     "2026": {
       "scope": "year",
       "films": null,
-      "entries": 105,
-      "distinctFilms": 100,
+      "entries": 106,
+      "distinctFilms": 101,
       "firstEntry": "2026-01-01",
-      "lastEntry": "2026-12-04",
-      "spanDays": 338,
-      "daysActive": 84,
+      "lastEntry": "2026-12-05",
+      "spanDays": 339,
+      "daysActive": 85,
       "multiFilmDays": 14,
       "rewatches": 25,
       "liked": 7,
-      "rated": 105,
+      "rated": 106,
       "releaseBreakdown": {
-        "sameYear": 14,
+        "sameYear": 15,
         "older": 91,
         "other": 0
       },
       "watchBreakdown": {
-        "firstWatches": 80,
+        "firstWatches": 81,
         "rewatches": 25
       },
       "reviewBreakdown": {
         "reviewed": 0,
-        "notReviewed": 105
+        "notReviewed": 106
       },
       "averageRating": 3.2,
       "perDay": 0.31,
@@ -40847,8 +40882,8 @@
       "perYear": [
         {
           "year": 2026,
-          "films": 105,
-          "days": 84
+          "films": 106,
+          "days": 85
         }
       ],
       "perWeekday": [
@@ -40858,7 +40893,7 @@
         9,
         10,
         20,
-        26
+        27
       ],
       "perMonthOfYear": [
         19,
@@ -40872,7 +40907,7 @@
         8,
         7,
         3,
-        1
+        2
       ],
       "monthSeries": [
         {
@@ -40921,7 +40956,7 @@
         },
         {
           "month": "2026-12",
-          "count": 1
+          "count": 2
         }
       ],
       "weekSeries": [
@@ -41217,7 +41252,7 @@
           "week": 49,
           "start": "2026-11-30",
           "end": "2026-12-06",
-          "count": 1
+          "count": 2
         },
         {
           "week": 50,
@@ -41271,7 +41306,7 @@
         },
         {
           "rating": 4.5,
-          "count": 5
+          "count": 6
         }
       ],
       "decades": [
@@ -41308,7 +41343,7 @@
         {
           "decade": 2020,
           "label": "2020s",
-          "count": 36,
+          "count": 37,
           "averageRating": 3.5
         }
       ],
@@ -41427,52 +41462,52 @@
           "slug": "barbershop"
         },
         {
-          "n": 105,
+          "n": 106,
           "kind": "latest",
-          "date": "2026-12-04",
-          "title": "Meet the Fockers",
-          "year": "2004",
-          "rating": 2,
-          "url": "https://letterboxd.com/nichtlegacy/film/meet-the-fockers/",
+          "date": "2026-12-05",
+          "title": "You Can See Everything",
+          "year": "2026",
+          "rating": 4.5,
+          "url": "https://letterboxd.com/nichtlegacy/film/you-can-see-everything/",
           "reviewed": false,
           "reviewUrl": null,
-          "filmUid": "film:51433",
-          "lid": "29NE",
-          "slug": "meet-the-fockers"
+          "filmUid": "film:1629443",
+          "lid": "16mVo",
+          "slug": "you-can-see-everything"
         }
       ]
     }
   },
   "allTime": {
     "scope": "all",
-    "films": 801,
-    "entries": 867,
-    "distinctFilms": 747,
+    "films": 802,
+    "entries": 868,
+    "distinctFilms": 748,
     "firstEntry": "2020-07-03",
-    "lastEntry": "2026-12-04",
-    "spanDays": 2346,
-    "daysActive": 631,
+    "lastEntry": "2026-12-05",
+    "spanDays": 2347,
+    "daysActive": 632,
     "multiFilmDays": 178,
     "rewatches": 137,
     "liked": 89,
-    "rated": 867,
+    "rated": 868,
     "releaseBreakdown": {
-      "sameYear": 74,
+      "sameYear": 75,
       "older": 793,
       "other": 0
     },
     "watchBreakdown": {
-      "firstWatches": 730,
+      "firstWatches": 731,
       "rewatches": 137
     },
     "reviewBreakdown": {
       "reviewed": 1,
-      "notReviewed": 866
+      "notReviewed": 867
     },
     "averageRating": 3.3,
     "perDay": 0.37,
     "perWeek": 2.6,
-    "perMonth": 11.2,
+    "perMonth": 11.3,
     "streak": {
       "length": 34,
       "startDate": "2025-01-27",
@@ -41521,8 +41556,8 @@
       },
       {
         "year": 2026,
-        "films": 105,
-        "days": 84
+        "films": 106,
+        "days": 85
       }
     ],
     "perWeekday": [
@@ -41532,7 +41567,7 @@
       105,
       116,
       130,
-      150
+      151
     ],
     "perMonthOfYear": [
       89,
@@ -41546,7 +41581,7 @@
       57,
       77,
       73,
-      78
+      79
     ],
     "monthSeries": [
       {
@@ -41859,7 +41894,7 @@
       },
       {
         "month": "2026-12",
-        "count": 1
+        "count": 2
       }
     ],
     "weekSeries": [],
@@ -41894,7 +41929,7 @@
       },
       {
         "rating": 4.5,
-        "count": 46
+        "count": 47
       },
       {
         "rating": 5,
@@ -41941,7 +41976,7 @@
       {
         "decade": 2020,
         "label": "2020s",
-        "count": 152,
+        "count": 153,
         "averageRating": 3.5
       }
     ],
@@ -42826,18 +42861,18 @@
         "slug": "muppets-from-space"
       },
       {
-        "n": 867,
+        "n": 868,
         "kind": "latest",
-        "date": "2026-12-04",
-        "title": "Meet the Fockers",
-        "year": "2004",
-        "rating": 2,
-        "url": "https://letterboxd.com/nichtlegacy/film/meet-the-fockers/",
+        "date": "2026-12-05",
+        "title": "You Can See Everything",
+        "year": "2026",
+        "rating": 4.5,
+        "url": "https://letterboxd.com/nichtlegacy/film/you-can-see-everything/",
         "reviewed": false,
         "reviewUrl": null,
-        "filmUid": "film:51433",
-        "lid": "29NE",
-        "slug": "meet-the-fockers"
+        "filmUid": "film:1629443",
+        "lid": "16mVo",
+        "slug": "you-can-see-everything"
       }
     ]
   }
