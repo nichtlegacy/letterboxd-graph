@@ -6,7 +6,7 @@
     2026,
     2025
   ],
-  "generatedAt": "2026-12-06T06:34:41.911Z",
+  "generatedAt": "2026-12-07T07:03:45.733Z",
   "meta": {
     "weekStart": "sunday",
     "minYear": 2025,
@@ -24593,49 +24593,49 @@
     }
   ],
   "onThisDay": {
-    "date": "2026-12-06",
+    "date": "2026-12-07",
     "films": [
       {
-        "date": "2025-12-06",
-        "title": "It's a Very Merry Muppet Christmas Movie",
-        "year": "2002",
+        "date": "2024-12-07",
+        "title": "Smiley Face",
+        "year": "2007",
+        "rating": 4.5,
+        "rewatch": true,
+        "liked": false,
+        "url": "https://letterboxd.com/nichtlegacy/film/smiley-face/6/",
+        "reviewed": false,
+        "reviewUrl": null,
+        "filmUid": "film:44082",
+        "lid": "1QG0",
+        "slug": "smiley-face"
+      },
+      {
+        "date": "2024-12-07",
+        "title": "Spring Breakers",
+        "year": "2012",
         "rating": 3,
         "rewatch": false,
         "liked": false,
-        "url": "https://letterboxd.com/nichtlegacy/film/its-a-very-merry-muppet-christmas-movie/",
+        "url": "https://letterboxd.com/nichtlegacy/film/spring-breakers/",
         "reviewed": false,
         "reviewUrl": null,
-        "filmUid": "film:43962",
-        "lid": "1QmE",
-        "slug": "its-a-very-merry-muppet-christmas-movie"
+        "filmUid": "film:96109",
+        "lid": "421s",
+        "slug": "spring-breakers"
       },
       {
-        "date": "2024-12-06",
-        "title": "Up in Smoke",
-        "year": "1978",
-        "rating": 3.5,
+        "date": "2023-12-07",
+        "title": "22 July",
+        "year": "2018",
+        "rating": 2.5,
         "rewatch": false,
         "liked": false,
-        "url": "https://letterboxd.com/nichtlegacy/film/up-in-smoke-1978/2/",
+        "url": "https://letterboxd.com/nichtlegacy/film/22-july/",
         "reviewed": false,
         "reviewUrl": null,
-        "filmUid": "film:45287",
-        "lid": "1TOm",
-        "slug": "up-in-smoke-1978"
-      },
-      {
-        "date": "2024-12-06",
-        "title": "Being John Malkovich",
-        "year": "1999",
-        "rating": 3,
-        "rewatch": false,
-        "liked": false,
-        "url": "https://letterboxd.com/nichtlegacy/film/being-john-malkovich/",
-        "reviewed": false,
-        "reviewUrl": null,
-        "filmUid": "film:51618",
-        "lid": "2ahu",
-        "slug": "being-john-malkovich"
+        "filmUid": "film:405546",
+        "lid": "h10E",
+        "slug": "22-july"
       }
     ]
   },
