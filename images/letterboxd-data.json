@@ -6,7 +6,7 @@
     2026,
     2025
   ],
-  "generatedAt": "2026-12-07T07:03:45.733Z",
+  "generatedAt": "2026-12-08T10:21:06.205Z",
   "meta": {
     "weekStart": "sunday",
     "minYear": 2025,
@@ -24593,51 +24593,8 @@
     }
   ],
   "onThisDay": {
-    "date": "2026-12-07",
-    "films": [
-      {
-        "date": "2024-12-07",
-        "title": "Smiley Face",
-        "year": "2007",
-        "rating": 4.5,
-        "rewatch": true,
-        "liked": false,
-        "url": "https://letterboxd.com/nichtlegacy/film/smiley-face/6/",
-        "reviewed": false,
-        "reviewUrl": null,
-        "filmUid": "film:44082",
-        "lid": "1QG0",
-        "slug": "smiley-face"
-      },
-      {
-        "date": "2024-12-07",
-        "title": "Spring Breakers",
-        "year": "2012",
-        "rating": 3,
-        "rewatch": false,
-        "liked": false,
-        "url": "https://letterboxd.com/nichtlegacy/film/spring-breakers/",
-        "reviewed": false,
-        "reviewUrl": null,
-        "filmUid": "film:96109",
-        "lid": "421s",
-        "slug": "spring-breakers"
-      },
-      {
-        "date": "2023-12-07",
-        "title": "22 July",
-        "year": "2018",
-        "rating": 2.5,
-        "rewatch": false,
-        "liked": false,
-        "url": "https://letterboxd.com/nichtlegacy/film/22-july/",
-        "reviewed": false,
-        "reviewUrl": null,
-        "filmUid": "film:405546",
-        "lid": "h10E",
-        "slug": "22-july"
-      }
-    ]
+    "date": "2026-12-08",
+    "films": []
   },
   "recent": [
     {
