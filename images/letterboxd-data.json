@@ -6,7 +6,7 @@
     2026,
     2025
   ],
-  "generatedAt": "2026-12-08T10:21:06.205Z",
+  "generatedAt": "2026-12-09T10:24:29.469Z",
   "meta": {
     "weekStart": "sunday",
     "minYear": 2025,
@@ -24593,8 +24593,37 @@
     }
   ],
   "onThisDay": {
-    "date": "2026-12-08",
-    "films": []
+    "date": "2026-12-09",
+    "films": [
+      {
+        "date": "2024-12-09",
+        "title": "Super Troopers 2",
+        "year": "2018",
+        "rating": 2.5,
+        "rewatch": false,
+        "liked": false,
+        "url": "https://letterboxd.com/nichtlegacy/film/super-troopers-2/",
+        "reviewed": false,
+        "reviewUrl": null,
+        "filmUid": "film:15614",
+        "lid": "ECo",
+        "slug": "super-troopers-2"
+      },
+      {
+        "date": "2024-12-09",
+        "title": "Jackass Forever",
+        "year": "2022",
+        "rating": 3.5,
+        "rewatch": false,
+        "liked": false,
+        "url": "https://letterboxd.com/nichtlegacy/film/jackass-forever/",
+        "reviewed": false,
+        "reviewUrl": null,
+        "filmUid": "film:581946",
+        "lid": "opUg",
+        "slug": "jackass-forever"
+      }
+    ]
   },
   "recent": [
     {
