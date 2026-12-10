@@ -6,7 +6,7 @@
     2026,
     2025
   ],
-  "generatedAt": "2026-12-09T10:24:29.469Z",
+  "generatedAt": "2026-12-10T13:43:25.030Z",
   "meta": {
     "weekStart": "sunday",
     "minYear": 2025,
@@ -24593,35 +24593,49 @@
     }
   ],
   "onThisDay": {
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "films": [
       {
-        "date": "2024-12-09",
-        "title": "Super Troopers 2",
-        "year": "2018",
-        "rating": 2.5,
+        "date": "2024-12-10",
+        "title": "Ali G Indahouse",
+        "year": "2002",
+        "rating": 3,
         "rewatch": false,
         "liked": false,
-        "url": "https://letterboxd.com/nichtlegacy/film/super-troopers-2/",
+        "url": "https://letterboxd.com/nichtlegacy/film/ali-g-indahouse/",
         "reviewed": false,
         "reviewUrl": null,
-        "filmUid": "film:15614",
-        "lid": "ECo",
-        "slug": "super-troopers-2"
+        "filmUid": "film:47294",
+        "lid": "1Z24",
+        "slug": "ali-g-indahouse"
       },
       {
-        "date": "2024-12-09",
-        "title": "Jackass Forever",
+        "date": "2024-12-10",
+        "title": "Jackass 4.5",
         "year": "2022",
         "rating": 3.5,
-        "rewatch": false,
+        "rewatch": true,
         "liked": false,
-        "url": "https://letterboxd.com/nichtlegacy/film/jackass-forever/",
+        "url": "https://letterboxd.com/nichtlegacy/film/jackass-45/1/",
         "reviewed": false,
         "reviewUrl": null,
-        "filmUid": "film:581946",
-        "lid": "opUg",
-        "slug": "jackass-forever"
+        "filmUid": "film:744926",
+        "lid": "vfTm",
+        "slug": "jackass-45"
+      },
+      {
+        "date": "2022-12-10",
+        "title": "The Wolf of Wall Street",
+        "year": "2013",
+        "rating": 4,
+        "rewatch": false,
+        "liked": true,
+        "url": "https://letterboxd.com/nichtlegacy/film/the-wolf-of-wall-street/",
+        "reviewed": false,
+        "reviewUrl": null,
+        "filmUid": "film:86114",
+        "lid": "3C1m",
+        "slug": "the-wolf-of-wall-street"
       }
     ]
   },
