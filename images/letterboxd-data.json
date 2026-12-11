@@ -6,7 +6,7 @@
     2026,
     2025
   ],
-  "generatedAt": "2026-12-10T13:43:25.030Z",
+  "generatedAt": "2026-12-11T14:15:14.992Z",
   "meta": {
     "weekStart": "sunday",
     "minYear": 2025,
@@ -24593,49 +24593,63 @@
     }
   ],
   "onThisDay": {
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "films": [
       {
-        "date": "2024-12-10",
-        "title": "Ali G Indahouse",
-        "year": "2002",
-        "rating": 3,
-        "rewatch": false,
-        "liked": false,
-        "url": "https://letterboxd.com/nichtlegacy/film/ali-g-indahouse/",
-        "reviewed": false,
-        "reviewUrl": null,
-        "filmUid": "film:47294",
-        "lid": "1Z24",
-        "slug": "ali-g-indahouse"
-      },
-      {
-        "date": "2024-12-10",
-        "title": "Jackass 4.5",
-        "year": "2022",
-        "rating": 3.5,
+        "date": "2025-12-11",
+        "title": "Deuce Bigalow: European Gigolo",
+        "year": "2005",
+        "rating": 2.5,
         "rewatch": true,
         "liked": false,
-        "url": "https://letterboxd.com/nichtlegacy/film/jackass-45/1/",
+        "url": "https://letterboxd.com/nichtlegacy/film/deuce-bigalow-european-gigolo/1/",
         "reviewed": false,
         "reviewUrl": null,
-        "filmUid": "film:744926",
-        "lid": "vfTm",
-        "slug": "jackass-45"
+        "filmUid": "film:45289",
+        "lid": "1TOG",
+        "slug": "deuce-bigalow-european-gigolo"
       },
       {
-        "date": "2022-12-10",
-        "title": "The Wolf of Wall Street",
-        "year": "2013",
-        "rating": 4,
+        "date": "2024-12-11",
+        "title": "Bad Trip",
+        "year": "2021",
+        "rating": 2,
         "rewatch": false,
-        "liked": true,
-        "url": "https://letterboxd.com/nichtlegacy/film/the-wolf-of-wall-street/",
+        "liked": false,
+        "url": "https://letterboxd.com/nichtlegacy/film/bad-trip-2021/",
         "reviewed": false,
         "reviewUrl": null,
-        "filmUid": "film:86114",
-        "lid": "3C1m",
-        "slug": "the-wolf-of-wall-street"
+        "filmUid": "film:506972",
+        "lid": "lgRG",
+        "slug": "bad-trip-2021"
+      },
+      {
+        "date": "2024-12-11",
+        "title": "Suck Me Shakespeer",
+        "year": "2013",
+        "rating": 2.5,
+        "rewatch": true,
+        "liked": false,
+        "url": "https://letterboxd.com/nichtlegacy/film/suck-me-shakespeer/1/",
+        "reviewed": false,
+        "reviewUrl": null,
+        "filmUid": "film:163417",
+        "lid": "6R7A",
+        "slug": "suck-me-shakespeer"
+      },
+      {
+        "date": "2024-12-11",
+        "title": "Youth in Revolt",
+        "year": "2009",
+        "rating": 2,
+        "rewatch": false,
+        "liked": false,
+        "url": "https://letterboxd.com/nichtlegacy/film/youth-in-revolt/",
+        "reviewed": false,
+        "reviewUrl": null,
+        "filmUid": "film:37957",
+        "lid": "1AK6",
+        "slug": "youth-in-revolt"
       }
     ]
   },
