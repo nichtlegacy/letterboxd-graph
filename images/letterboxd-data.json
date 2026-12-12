@@ -6,7 +6,7 @@
     2026,
     2025
   ],
-  "generatedAt": "2026-12-11T14:15:14.992Z",
+  "generatedAt": "2026-12-12T14:08:08.316Z",
   "meta": {
     "weekStart": "sunday",
     "minYear": 2025,
@@ -24593,63 +24593,49 @@
     }
   ],
   "onThisDay": {
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "films": [
       {
-        "date": "2025-12-11",
-        "title": "Deuce Bigalow: European Gigolo",
-        "year": "2005",
+        "date": "2025-12-12",
+        "title": "National Lampoon Presents Dorm Daze",
+        "year": "2003",
         "rating": 2.5,
-        "rewatch": true,
-        "liked": false,
-        "url": "https://letterboxd.com/nichtlegacy/film/deuce-bigalow-european-gigolo/1/",
-        "reviewed": false,
-        "reviewUrl": null,
-        "filmUid": "film:45289",
-        "lid": "1TOG",
-        "slug": "deuce-bigalow-european-gigolo"
-      },
-      {
-        "date": "2024-12-11",
-        "title": "Bad Trip",
-        "year": "2021",
-        "rating": 2,
         "rewatch": false,
         "liked": false,
-        "url": "https://letterboxd.com/nichtlegacy/film/bad-trip-2021/",
+        "url": "https://letterboxd.com/nichtlegacy/film/national-lampoon-presents-dorm-daze/",
         "reviewed": false,
         "reviewUrl": null,
-        "filmUid": "film:506972",
-        "lid": "lgRG",
-        "slug": "bad-trip-2021"
+        "filmUid": "film:40576",
+        "lid": "1Hyw",
+        "slug": "national-lampoon-presents-dorm-daze"
       },
       {
-        "date": "2024-12-11",
-        "title": "Suck Me Shakespeer",
+        "date": "2024-12-12",
+        "title": "Smiley Face",
+        "year": "2007",
+        "rating": 4.5,
+        "rewatch": true,
+        "liked": false,
+        "url": "https://letterboxd.com/nichtlegacy/film/smiley-face/7/",
+        "reviewed": false,
+        "reviewUrl": null,
+        "filmUid": "film:44082",
+        "lid": "1QG0",
+        "slug": "smiley-face"
+      },
+      {
+        "date": "2023-12-12",
+        "title": "Jobs",
         "year": "2013",
-        "rating": 2.5,
-        "rewatch": true,
-        "liked": false,
-        "url": "https://letterboxd.com/nichtlegacy/film/suck-me-shakespeer/1/",
-        "reviewed": false,
-        "reviewUrl": null,
-        "filmUid": "film:163417",
-        "lid": "6R7A",
-        "slug": "suck-me-shakespeer"
-      },
-      {
-        "date": "2024-12-11",
-        "title": "Youth in Revolt",
-        "year": "2009",
-        "rating": 2,
+        "rating": 3.5,
         "rewatch": false,
         "liked": false,
-        "url": "https://letterboxd.com/nichtlegacy/film/youth-in-revolt/",
+        "url": "https://letterboxd.com/nichtlegacy/film/jobs/1/",
         "reviewed": false,
         "reviewUrl": null,
-        "filmUid": "film:37957",
-        "lid": "1AK6",
-        "slug": "youth-in-revolt"
+        "filmUid": "film:91952",
+        "lid": "3RcY",
+        "slug": "jobs"
       }
     ]
   },
