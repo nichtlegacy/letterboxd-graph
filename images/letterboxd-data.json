@@ -6,7 +6,7 @@
     2026,
     2025
   ],
-  "generatedAt": "2026-12-13T12:25:21.343Z",
+  "generatedAt": "2026-12-14T13:11:33.275Z",
   "meta": {
     "weekStart": "sunday",
     "minYear": 2025,
@@ -18,8 +18,8 @@
     "maxCount": 5
   },
   "stats": {
-    "films": 509,
-    "daysActive": 352,
+    "films": 510,
+    "daysActive": 353,
     "streak": 34,
     "streakFilms": 53,
     "rewatches": 84,
@@ -14951,10 +14951,24 @@
       "date": "2026-12-13",
       "week": 102,
       "weekday": 0,
-      "count": 0,
-      "ratingAvg": null,
-      "films": [],
-      "level": 0,
+      "count": 1,
+      "ratingAvg": 2.5,
+      "films": [
+        {
+          "title": "How to Rob a Bank",
+          "year": "2026",
+          "rating": 2.5,
+          "rewatch": false,
+          "liked": false,
+          "url": "https://letterboxd.com/nichtlegacy/film/how-to-rob-a-bank-2026/",
+          "reviewed": false,
+          "reviewUrl": null,
+          "filmUid": "film:1315293",
+          "lid": "TbG2",
+          "slug": "how-to-rob-a-bank-2026"
+        }
+      ],
+      "level": 1,
       "inRange": true,
       "url": "https://letterboxd.com/nichtlegacy/diary/films/for/2026/12/13/"
     },
@@ -24590,28 +24604,105 @@
         }
       ],
       "url": "https://letterboxd.com/nichtlegacy/diary/films/for/2026/12/05/"
+    },
+    {
+      "date": "2026-12-13",
+      "count": 1,
+      "ratingAvg": 2.5,
+      "films": [
+        {
+          "title": "How to Rob a Bank",
+          "year": "2026",
+          "rating": 2.5,
+          "rewatch": false,
+          "liked": false,
+          "url": "https://letterboxd.com/nichtlegacy/film/how-to-rob-a-bank-2026/",
+          "reviewed": false,
+          "reviewUrl": null,
+          "filmUid": "film:1315293",
+          "lid": "TbG2",
+          "slug": "how-to-rob-a-bank-2026"
+        }
+      ],
+      "url": "https://letterboxd.com/nichtlegacy/diary/films/for/2026/12/13/"
     }
   ],
   "onThisDay": {
-    "date": "2026-12-13",
+    "date": "2026-12-14",
     "films": [
       {
-        "date": "2024-12-13",
-        "title": "Jobs",
-        "year": "2013",
-        "rating": 3.5,
-        "rewatch": true,
+        "date": "2025-12-14",
+        "title": "The Running Man",
+        "year": "2025",
+        "rating": 4,
+        "rewatch": false,
         "liked": false,
-        "url": "https://letterboxd.com/nichtlegacy/film/jobs/",
+        "url": "https://letterboxd.com/nichtlegacy/film/the-running-man-2025/",
         "reviewed": false,
         "reviewUrl": null,
-        "filmUid": "film:91952",
-        "lid": "3RcY",
-        "slug": "jobs"
+        "filmUid": "film:716178",
+        "lid": "u36A",
+        "slug": "the-running-man-2025"
+      },
+      {
+        "date": "2024-12-14",
+        "title": "Palm Springs",
+        "year": "2020",
+        "rating": 3,
+        "rewatch": false,
+        "liked": false,
+        "url": "https://letterboxd.com/nichtlegacy/film/palm-springs-2020/",
+        "reviewed": false,
+        "reviewUrl": null,
+        "filmUid": "film:515467",
+        "lid": "lCXQ",
+        "slug": "palm-springs-2020"
+      },
+      {
+        "date": "2024-12-14",
+        "title": "Carry-On",
+        "year": "2024",
+        "rating": 3,
+        "rewatch": false,
+        "liked": false,
+        "url": "https://letterboxd.com/nichtlegacy/film/carry-on-2024/",
+        "reviewed": false,
+        "reviewUrl": null,
+        "filmUid": "film:905876",
+        "lid": "C0B2",
+        "slug": "carry-on-2024"
+      },
+      {
+        "date": "2023-12-14",
+        "title": "Jurassic World",
+        "year": "2015",
+        "rating": 2.5,
+        "rewatch": false,
+        "liked": false,
+        "url": "https://letterboxd.com/nichtlegacy/film/jurassic-world/",
+        "reviewed": false,
+        "reviewUrl": null,
+        "filmUid": "film:104174",
+        "lid": "4n0g",
+        "slug": "jurassic-world"
       }
     ]
   },
   "recent": [
+    {
+      "date": "2026-12-13",
+      "title": "How to Rob a Bank",
+      "year": "2026",
+      "rating": 2.5,
+      "rewatch": false,
+      "liked": false,
+      "url": "https://letterboxd.com/nichtlegacy/film/how-to-rob-a-bank-2026/",
+      "reviewed": false,
+      "reviewUrl": null,
+      "filmUid": "film:1315293",
+      "lid": "TbG2",
+      "slug": "how-to-rob-a-bank-2026"
+    },
     {
       "date": "2026-12-05",
       "title": "You Can See Everything",
@@ -24821,23 +24912,23 @@
       "filmUid": "film:431888",
       "lid": "i7xm",
       "slug": "the-mitchells-vs-the-machines"
-    },
-    {
-      "date": "2026-09-20",
-      "title": "Crime 101",
-      "year": "2026",
-      "rating": 3,
-      "rewatch": false,
-      "liked": false,
-      "url": "https://letterboxd.com/nichtlegacy/film/crime-101/",
-      "reviewed": false,
-      "reviewUrl": null,
-      "filmUid": "film:1058132",
-      "lid": "IoGs",
-      "slug": "crime-101"
     }
   ],
   "diary": [
+    {
+      "date": "2026-12-13",
+      "title": "How to Rob a Bank",
+      "year": "2026",
+      "rating": 2.5,
+      "rewatch": false,
+      "liked": false,
+      "url": "https://letterboxd.com/nichtlegacy/film/how-to-rob-a-bank-2026/",
+      "reviewed": false,
+      "reviewUrl": null,
+      "filmUid": "film:1315293",
+      "lid": "TbG2",
+      "slug": "how-to-rob-a-bank-2026"
+    },
     {
       "date": "2026-12-05",
       "title": "You Can See Everything",
@@ -40809,33 +40900,33 @@
     "2026": {
       "scope": "year",
       "films": null,
-      "entries": 106,
-      "distinctFilms": 101,
+      "entries": 107,
+      "distinctFilms": 102,
       "firstEntry": "2026-01-01",
-      "lastEntry": "2026-12-05",
-      "spanDays": 339,
-      "daysActive": 85,
+      "lastEntry": "2026-12-13",
+      "spanDays": 347,
+      "daysActive": 86,
       "multiFilmDays": 14,
       "rewatches": 25,
       "liked": 7,
-      "rated": 106,
+      "rated": 107,
       "releaseBreakdown": {
-        "sameYear": 15,
+        "sameYear": 16,
         "older": 91,
         "other": 0
       },
       "watchBreakdown": {
-        "firstWatches": 81,
+        "firstWatches": 82,
         "rewatches": 25
       },
       "reviewBreakdown": {
         "reviewed": 0,
-        "notReviewed": 106
+        "notReviewed": 107
       },
       "averageRating": 3.2,
       "perDay": 0.31,
       "perWeek": 2.2,
-      "perMonth": 9.5,
+      "perMonth": 9.4,
       "streak": {
         "length": 6,
         "startDate": "2026-03-28",
@@ -40854,12 +40945,12 @@
       "perYear": [
         {
           "year": 2026,
-          "films": 106,
-          "days": 85
+          "films": 107,
+          "days": 86
         }
       ],
       "perWeekday": [
-        21,
+        22,
         11,
         8,
         9,
@@ -40879,7 +40970,7 @@
         8,
         7,
         3,
-        2
+        3
       ],
       "monthSeries": [
         {
@@ -40928,7 +41019,7 @@
         },
         {
           "month": "2026-12",
-          "count": 2
+          "count": 3
         }
       ],
       "weekSeries": [
@@ -41230,7 +41321,7 @@
           "week": 50,
           "start": "2026-12-07",
           "end": "2026-12-13",
-          "count": 0
+          "count": 1
         },
         {
           "week": 51,
@@ -41262,7 +41353,7 @@
         },
         {
           "rating": 2.5,
-          "count": 18
+          "count": 19
         },
         {
           "rating": 3,
@@ -41315,7 +41406,7 @@
         {
           "decade": 2020,
           "label": "2020s",
-          "count": 37,
+          "count": 38,
           "averageRating": 3.5
         }
       ],
@@ -41434,52 +41525,52 @@
           "slug": "barbershop"
         },
         {
-          "n": 106,
+          "n": 107,
           "kind": "latest",
-          "date": "2026-12-05",
-          "title": "You Can See Everything",
+          "date": "2026-12-13",
+          "title": "How to Rob a Bank",
           "year": "2026",
-          "rating": 4.5,
-          "url": "https://letterboxd.com/nichtlegacy/film/you-can-see-everything/",
+          "rating": 2.5,
+          "url": "https://letterboxd.com/nichtlegacy/film/how-to-rob-a-bank-2026/",
           "reviewed": false,
           "reviewUrl": null,
-          "filmUid": "film:1629443",
-          "lid": "16mVo",
-          "slug": "you-can-see-everything"
+          "filmUid": "film:1315293",
+          "lid": "TbG2",
+          "slug": "how-to-rob-a-bank-2026"
         }
       ]
     }
   },
   "allTime": {
     "scope": "all",
-    "films": 802,
-    "entries": 868,
-    "distinctFilms": 748,
+    "films": 803,
+    "entries": 869,
+    "distinctFilms": 749,
     "firstEntry": "2020-07-03",
-    "lastEntry": "2026-12-05",
-    "spanDays": 2347,
-    "daysActive": 632,
+    "lastEntry": "2026-12-13",
+    "spanDays": 2355,
+    "daysActive": 633,
     "multiFilmDays": 178,
     "rewatches": 137,
     "liked": 89,
-    "rated": 868,
+    "rated": 869,
     "releaseBreakdown": {
-      "sameYear": 75,
+      "sameYear": 76,
       "older": 793,
       "other": 0
     },
     "watchBreakdown": {
-      "firstWatches": 731,
+      "firstWatches": 732,
       "rewatches": 137
     },
     "reviewBreakdown": {
       "reviewed": 1,
-      "notReviewed": 867
+      "notReviewed": 868
     },
     "averageRating": 3.3,
     "perDay": 0.37,
     "perWeek": 2.6,
-    "perMonth": 11.3,
+    "perMonth": 11.2,
     "streak": {
       "length": 34,
       "startDate": "2025-01-27",
@@ -41528,12 +41619,12 @@
       },
       {
         "year": 2026,
-        "films": 106,
-        "days": 85
+        "films": 107,
+        "days": 86
       }
     ],
     "perWeekday": [
-      137,
+      138,
       122,
       107,
       105,
@@ -41553,7 +41644,7 @@
       57,
       77,
       73,
-      79
+      80
     ],
     "monthSeries": [
       {
@@ -41866,7 +41957,7 @@
       },
       {
         "month": "2026-12",
-        "count": 2
+        "count": 3
       }
     ],
     "weekSeries": [],
@@ -41885,7 +41976,7 @@
       },
       {
         "rating": 2.5,
-        "count": 136
+        "count": 137
       },
       {
         "rating": 3,
@@ -41948,7 +42039,7 @@
       {
         "decade": 2020,
         "label": "2020s",
-        "count": 153,
+        "count": 154,
         "averageRating": 3.5
       }
     ],
@@ -42833,18 +42924,18 @@
         "slug": "muppets-from-space"
       },
       {
-        "n": 868,
+        "n": 869,
         "kind": "latest",
-        "date": "2026-12-05",
-        "title": "You Can See Everything",
+        "date": "2026-12-13",
+        "title": "How to Rob a Bank",
         "year": "2026",
-        "rating": 4.5,
-        "url": "https://letterboxd.com/nichtlegacy/film/you-can-see-everything/",
+        "rating": 2.5,
+        "url": "https://letterboxd.com/nichtlegacy/film/how-to-rob-a-bank-2026/",
         "reviewed": false,
         "reviewUrl": null,
-        "filmUid": "film:1629443",
-        "lid": "16mVo",
-        "slug": "you-can-see-everything"
+        "filmUid": "film:1315293",
+        "lid": "TbG2",
+        "slug": "how-to-rob-a-bank-2026"
       }
     ]
   }
