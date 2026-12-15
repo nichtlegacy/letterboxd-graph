@@ -6,7 +6,7 @@
     2026,
     2025
   ],
-  "generatedAt": "2026-12-14T13:11:33.275Z",
+  "generatedAt": "2026-12-15T18:58:15.715Z",
   "meta": {
     "weekStart": "sunday",
     "minYear": 2025,
@@ -24628,63 +24628,21 @@
     }
   ],
   "onThisDay": {
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "films": [
       {
-        "date": "2025-12-14",
-        "title": "The Running Man",
-        "year": "2025",
+        "date": "2024-12-15",
+        "title": "Harry Potter and the Goblet of Fire",
+        "year": "2005",
         "rating": 4,
         "rewatch": false,
-        "liked": false,
-        "url": "https://letterboxd.com/nichtlegacy/film/the-running-man-2025/",
+        "liked": true,
+        "url": "https://letterboxd.com/nichtlegacy/film/harry-potter-and-the-goblet-of-fire/",
         "reviewed": false,
         "reviewUrl": null,
-        "filmUid": "film:716178",
-        "lid": "u36A",
-        "slug": "the-running-man-2025"
-      },
-      {
-        "date": "2024-12-14",
-        "title": "Palm Springs",
-        "year": "2020",
-        "rating": 3,
-        "rewatch": false,
-        "liked": false,
-        "url": "https://letterboxd.com/nichtlegacy/film/palm-springs-2020/",
-        "reviewed": false,
-        "reviewUrl": null,
-        "filmUid": "film:515467",
-        "lid": "lCXQ",
-        "slug": "palm-springs-2020"
-      },
-      {
-        "date": "2024-12-14",
-        "title": "Carry-On",
-        "year": "2024",
-        "rating": 3,
-        "rewatch": false,
-        "liked": false,
-        "url": "https://letterboxd.com/nichtlegacy/film/carry-on-2024/",
-        "reviewed": false,
-        "reviewUrl": null,
-        "filmUid": "film:905876",
-        "lid": "C0B2",
-        "slug": "carry-on-2024"
-      },
-      {
-        "date": "2023-12-14",
-        "title": "Jurassic World",
-        "year": "2015",
-        "rating": 2.5,
-        "rewatch": false,
-        "liked": false,
-        "url": "https://letterboxd.com/nichtlegacy/film/jurassic-world/",
-        "reviewed": false,
-        "reviewUrl": null,
-        "filmUid": "film:104174",
-        "lid": "4n0g",
-        "slug": "jurassic-world"
+        "filmUid": "film:51450",
+        "lid": "29Qo",
+        "slug": "harry-potter-and-the-goblet-of-fire"
       }
     ]
   },
