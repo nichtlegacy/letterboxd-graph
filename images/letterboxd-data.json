@@ -6,7 +6,7 @@
     2026,
     2025
   ],
-  "generatedAt": "2026-12-15T18:58:15.715Z",
+  "generatedAt": "2026-12-16T11:24:02.846Z",
   "meta": {
     "weekStart": "sunday",
     "minYear": 2025,
@@ -24628,23 +24628,8 @@
     }
   ],
   "onThisDay": {
-    "date": "2026-12-15",
-    "films": [
-      {
-        "date": "2024-12-15",
-        "title": "Harry Potter and the Goblet of Fire",
-        "year": "2005",
-        "rating": 4,
-        "rewatch": false,
-        "liked": true,
-        "url": "https://letterboxd.com/nichtlegacy/film/harry-potter-and-the-goblet-of-fire/",
-        "reviewed": false,
-        "reviewUrl": null,
-        "filmUid": "film:51450",
-        "lid": "29Qo",
-        "slug": "harry-potter-and-the-goblet-of-fire"
-      }
-    ]
+    "date": "2026-12-16",
+    "films": []
   },
   "recent": [
     {
