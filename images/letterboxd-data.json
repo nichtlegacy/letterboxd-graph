@@ -6,7 +6,7 @@
     2026,
     2025
   ],
-  "generatedAt": "2026-12-16T11:24:02.846Z",
+  "generatedAt": "2026-12-17T05:08:08.159Z",
   "meta": {
     "weekStart": "sunday",
     "minYear": 2025,
@@ -24628,8 +24628,51 @@
     }
   ],
   "onThisDay": {
-    "date": "2026-12-16",
-    "films": []
+    "date": "2026-12-17",
+    "films": [
+      {
+        "date": "2024-12-17",
+        "title": "The Remarkable Life of Ibelin",
+        "year": "2024",
+        "rating": 3.5,
+        "rewatch": false,
+        "liked": false,
+        "url": "https://letterboxd.com/nichtlegacy/film/the-remarkable-life-of-ibelin/",
+        "reviewed": false,
+        "reviewUrl": null,
+        "filmUid": "film:1054591",
+        "lid": "Iftk",
+        "slug": "the-remarkable-life-of-ibelin"
+      },
+      {
+        "date": "2024-12-17",
+        "title": "Don't Be a Menace to South Central While Drinking Your Juice in the Hood",
+        "year": "1996",
+        "rating": 3,
+        "rewatch": true,
+        "liked": false,
+        "url": "https://letterboxd.com/nichtlegacy/film/dont-be-a-menace-to-south-central-while-drinking-your-juice-in-the-hood/2/",
+        "reviewed": false,
+        "reviewUrl": null,
+        "filmUid": "film:46067",
+        "lid": "1VQa",
+        "slug": "dont-be-a-menace-to-south-central-while-drinking-your-juice-in-the-hood"
+      },
+      {
+        "date": "2023-12-17",
+        "title": "Jurassic World: Fallen Kingdom",
+        "year": "2018",
+        "rating": 2,
+        "rewatch": false,
+        "liked": false,
+        "url": "https://letterboxd.com/nichtlegacy/film/jurassic-world-fallen-kingdom/",
+        "reviewed": false,
+        "reviewUrl": null,
+        "filmUid": "film:281529",
+        "lid": "bOnU",
+        "slug": "jurassic-world-fallen-kingdom"
+      }
+    ]
   },
   "recent": [
     {
