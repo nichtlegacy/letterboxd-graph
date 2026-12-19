@@ -6,7 +6,7 @@
     2026,
     2025
   ],
-  "generatedAt": "2026-12-18T04:36:05.206Z",
+  "generatedAt": "2026-12-19T04:29:07.693Z",
   "meta": {
     "weekStart": "sunday",
     "minYear": 2025,
@@ -24628,8 +24628,37 @@
     }
   ],
   "onThisDay": {
-    "date": "2026-12-18",
-    "films": []
+    "date": "2026-12-19",
+    "films": [
+      {
+        "date": "2024-12-19",
+        "title": "National Treasure: Book of Secrets",
+        "year": "2007",
+        "rating": 3,
+        "rewatch": false,
+        "liked": false,
+        "url": "https://letterboxd.com/nichtlegacy/film/national-treasure-book-of-secrets/",
+        "reviewed": false,
+        "reviewUrl": null,
+        "filmUid": "film:48220",
+        "lid": "21rq",
+        "slug": "national-treasure-book-of-secrets"
+      },
+      {
+        "date": "2023-12-19",
+        "title": "The Social Network",
+        "year": "2010",
+        "rating": 4,
+        "rewatch": false,
+        "liked": true,
+        "url": "https://letterboxd.com/nichtlegacy/film/the-social-network/",
+        "reviewed": false,
+        "reviewUrl": null,
+        "filmUid": "film:26711",
+        "lid": "17ue",
+        "slug": "the-social-network"
+      }
+    ]
   },
   "recent": [
     {
