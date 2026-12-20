@@ -6,7 +6,7 @@
     2026,
     2025
   ],
-  "generatedAt": "2026-12-19T04:29:07.693Z",
+  "generatedAt": "2026-12-20T04:13:05.436Z",
   "meta": {
     "weekStart": "sunday",
     "minYear": 2025,
@@ -24628,35 +24628,63 @@
     }
   ],
   "onThisDay": {
-    "date": "2026-12-19",
+    "date": "2026-12-20",
     "films": [
       {
-        "date": "2024-12-19",
-        "title": "National Treasure: Book of Secrets",
-        "year": "2007",
-        "rating": 3,
+        "date": "2025-12-20",
+        "title": "High Fidelity",
+        "year": "2000",
+        "rating": 3.5,
         "rewatch": false,
         "liked": false,
-        "url": "https://letterboxd.com/nichtlegacy/film/national-treasure-book-of-secrets/",
+        "url": "https://letterboxd.com/nichtlegacy/film/high-fidelity/",
         "reviewed": false,
         "reviewUrl": null,
-        "filmUid": "film:48220",
-        "lid": "21rq",
-        "slug": "national-treasure-book-of-secrets"
+        "filmUid": "film:51813",
+        "lid": "2aMW",
+        "slug": "high-fidelity"
       },
       {
-        "date": "2023-12-19",
-        "title": "The Social Network",
-        "year": "2010",
+        "date": "2024-12-20",
+        "title": "Zoolander 2",
+        "year": "2016",
+        "rating": 2.5,
+        "rewatch": true,
+        "liked": false,
+        "url": "https://letterboxd.com/nichtlegacy/film/zoolander-2/",
+        "reviewed": false,
+        "reviewUrl": null,
+        "filmUid": "film:257397",
+        "lid": "aNBE",
+        "slug": "zoolander-2"
+      },
+      {
+        "date": "2022-12-20",
+        "title": "Ocean's Thirteen",
+        "year": "2007",
+        "rating": 3.5,
+        "rewatch": false,
+        "liked": false,
+        "url": "https://letterboxd.com/nichtlegacy/film/oceans-thirteen/",
+        "reviewed": false,
+        "reviewUrl": null,
+        "filmUid": "film:51761",
+        "lid": "2aEy",
+        "slug": "oceans-thirteen"
+      },
+      {
+        "date": "2022-12-20",
+        "title": "American Psycho",
+        "year": "2000",
         "rating": 4,
         "rewatch": false,
         "liked": true,
-        "url": "https://letterboxd.com/nichtlegacy/film/the-social-network/",
+        "url": "https://letterboxd.com/nichtlegacy/film/american-psycho/",
         "reviewed": false,
         "reviewUrl": null,
-        "filmUid": "film:26711",
-        "lid": "17ue",
-        "slug": "the-social-network"
+        "filmUid": "film:51097",
+        "lid": "28Vs",
+        "slug": "american-psycho"
       }
     ]
   },
