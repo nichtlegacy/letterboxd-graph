@@ -6,7 +6,7 @@
     2026,
     2025
   ],
-  "generatedAt": "2026-12-20T04:13:05.436Z",
+  "generatedAt": "2026-12-21T04:43:04.308Z",
   "meta": {
     "weekStart": "sunday",
     "minYear": 2025,
@@ -18,8 +18,8 @@
     "maxCount": 5
   },
   "stats": {
-    "films": 510,
-    "daysActive": 353,
+    "films": 511,
+    "daysActive": 354,
     "streak": 34,
     "streakFilms": 53,
     "rewatches": 84,
@@ -15042,10 +15042,24 @@
       "date": "2026-12-20",
       "week": 103,
       "weekday": 0,
-      "count": 0,
-      "ratingAvg": null,
-      "films": [],
-      "level": 0,
+      "count": 1,
+      "ratingAvg": 3,
+      "films": [
+        {
+          "title": "Avengers: Doomsday",
+          "year": "2026",
+          "rating": 3,
+          "rewatch": false,
+          "liked": false,
+          "url": "https://letterboxd.com/nichtlegacy/film/avengers-doomsday/",
+          "reviewed": false,
+          "reviewUrl": null,
+          "filmUid": "film:903889",
+          "lid": "BVqy",
+          "slug": "avengers-doomsday"
+        }
+      ],
+      "level": 1,
       "inRange": true,
       "url": "https://letterboxd.com/nichtlegacy/diary/films/for/2026/12/20/"
     },
@@ -24625,70 +24639,119 @@
         }
       ],
       "url": "https://letterboxd.com/nichtlegacy/diary/films/for/2026/12/13/"
+    },
+    {
+      "date": "2026-12-20",
+      "count": 1,
+      "ratingAvg": 3,
+      "films": [
+        {
+          "title": "Avengers: Doomsday",
+          "year": "2026",
+          "rating": 3,
+          "rewatch": false,
+          "liked": false,
+          "url": "https://letterboxd.com/nichtlegacy/film/avengers-doomsday/",
+          "reviewed": false,
+          "reviewUrl": null,
+          "filmUid": "film:903889",
+          "lid": "BVqy",
+          "slug": "avengers-doomsday"
+        }
+      ],
+      "url": "https://letterboxd.com/nichtlegacy/diary/films/for/2026/12/20/"
     }
   ],
   "onThisDay": {
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "films": [
       {
-        "date": "2025-12-20",
-        "title": "High Fidelity",
-        "year": "2000",
-        "rating": 3.5,
+        "date": "2025-12-21",
+        "title": "Muppets from Space",
+        "year": "1999",
+        "rating": 2.5,
         "rewatch": false,
         "liked": false,
-        "url": "https://letterboxd.com/nichtlegacy/film/high-fidelity/",
+        "url": "https://letterboxd.com/nichtlegacy/film/muppets-from-space/",
         "reviewed": false,
         "reviewUrl": null,
-        "filmUid": "film:51813",
-        "lid": "2aMW",
-        "slug": "high-fidelity"
+        "filmUid": "film:46443",
+        "lid": "1WOO",
+        "slug": "muppets-from-space"
       },
       {
-        "date": "2024-12-20",
-        "title": "Zoolander 2",
-        "year": "2016",
-        "rating": 2.5,
+        "date": "2025-12-21",
+        "title": "The Secret Life of Walter Mitty",
+        "year": "2013",
+        "rating": 3,
+        "rewatch": false,
+        "liked": false,
+        "url": "https://letterboxd.com/nichtlegacy/film/the-secret-life-of-walter-mitty-2013/",
+        "reviewed": false,
+        "reviewUrl": null,
+        "filmUid": "film:92619",
+        "lid": "3SWy",
+        "slug": "the-secret-life-of-walter-mitty-2013"
+      },
+      {
+        "date": "2024-12-21",
+        "title": "The Big Lebowski",
+        "year": "1998",
+        "rating": 4.5,
+        "rewatch": true,
+        "liked": true,
+        "url": "https://letterboxd.com/nichtlegacy/film/the-big-lebowski/1/",
+        "reviewed": false,
+        "reviewUrl": null,
+        "filmUid": "film:51935",
+        "lid": "2b6C",
+        "slug": "the-big-lebowski"
+      },
+      {
+        "date": "2024-12-21",
+        "title": "Horrible Bosses",
+        "year": "2011",
+        "rating": 2,
         "rewatch": true,
         "liked": false,
-        "url": "https://letterboxd.com/nichtlegacy/film/zoolander-2/",
+        "url": "https://letterboxd.com/nichtlegacy/film/horrible-bosses/",
         "reviewed": false,
         "reviewUrl": null,
-        "filmUid": "film:257397",
-        "lid": "aNBE",
-        "slug": "zoolander-2"
+        "filmUid": "film:14285",
+        "lid": "Ba2",
+        "slug": "horrible-bosses"
       },
       {
-        "date": "2022-12-20",
-        "title": "Ocean's Thirteen",
-        "year": "2007",
-        "rating": 3.5,
+        "date": "2023-12-21",
+        "title": "Jurassic World Dominion",
+        "year": "2022",
+        "rating": 2.5,
         "rewatch": false,
         "liked": false,
-        "url": "https://letterboxd.com/nichtlegacy/film/oceans-thirteen/",
+        "url": "https://letterboxd.com/nichtlegacy/film/jurassic-world-dominion/",
         "reviewed": false,
         "reviewUrl": null,
-        "filmUid": "film:51761",
-        "lid": "2aEy",
-        "slug": "oceans-thirteen"
-      },
-      {
-        "date": "2022-12-20",
-        "title": "American Psycho",
-        "year": "2000",
-        "rating": 4,
-        "rewatch": false,
-        "liked": true,
-        "url": "https://letterboxd.com/nichtlegacy/film/american-psycho/",
-        "reviewed": false,
-        "reviewUrl": null,
-        "filmUid": "film:51097",
-        "lid": "28Vs",
-        "slug": "american-psycho"
+        "filmUid": "film:437050",
+        "lid": "ikXW",
+        "slug": "jurassic-world-dominion"
       }
     ]
   },
   "recent": [
+    {
+      "date": "2026-12-20",
+      "title": "Avengers: Doomsday",
+      "year": "2026",
+      "rating": 3,
+      "rewatch": false,
+      "liked": false,
+      "url": "https://letterboxd.com/nichtlegacy/film/avengers-doomsday/",
+      "reviewed": false,
+      "reviewUrl": null,
+      "filmUid": "film:903889",
+      "lid": "BVqy",
+      "slug": "avengers-doomsday"
+    },
     {
       "date": "2026-12-13",
       "title": "How to Rob a Bank",
@@ -24898,23 +24961,23 @@
       "filmUid": "film:467061",
       "lid": "jB2q",
       "slug": "the-ballad-of-buster-scruggs"
-    },
-    {
-      "date": "2026-09-25",
-      "title": "The Mitchells vs. the Machines",
-      "year": "2021",
-      "rating": 2.5,
-      "rewatch": false,
-      "liked": false,
-      "url": "https://letterboxd.com/nichtlegacy/film/the-mitchells-vs-the-machines/",
-      "reviewed": false,
-      "reviewUrl": null,
-      "filmUid": "film:431888",
-      "lid": "i7xm",
-      "slug": "the-mitchells-vs-the-machines"
     }
   ],
   "diary": [
+    {
+      "date": "2026-12-20",
+      "title": "Avengers: Doomsday",
+      "year": "2026",
+      "rating": 3,
+      "rewatch": false,
+      "liked": false,
+      "url": "https://letterboxd.com/nichtlegacy/film/avengers-doomsday/",
+      "reviewed": false,
+      "reviewUrl": null,
+      "filmUid": "film:903889",
+      "lid": "BVqy",
+      "slug": "avengers-doomsday"
+    },
     {
       "date": "2026-12-13",
       "title": "How to Rob a Bank",
@@ -40900,33 +40963,33 @@
     "2026": {
       "scope": "year",
       "films": null,
-      "entries": 107,
-      "distinctFilms": 102,
+      "entries": 108,
+      "distinctFilms": 103,
       "firstEntry": "2026-01-01",
-      "lastEntry": "2026-12-13",
-      "spanDays": 347,
-      "daysActive": 86,
+      "lastEntry": "2026-12-20",
+      "spanDays": 354,
+      "daysActive": 87,
       "multiFilmDays": 14,
       "rewatches": 25,
       "liked": 7,
-      "rated": 107,
+      "rated": 108,
       "releaseBreakdown": {
-        "sameYear": 16,
+        "sameYear": 17,
         "older": 91,
         "other": 0
       },
       "watchBreakdown": {
-        "firstWatches": 82,
+        "firstWatches": 83,
         "rewatches": 25
       },
       "reviewBreakdown": {
         "reviewed": 0,
-        "notReviewed": 107
+        "notReviewed": 108
       },
       "averageRating": 3.2,
       "perDay": 0.31,
-      "perWeek": 2.2,
-      "perMonth": 9.4,
+      "perWeek": 2.1,
+      "perMonth": 9.3,
       "streak": {
         "length": 6,
         "startDate": "2026-03-28",
@@ -40945,12 +41008,12 @@
       "perYear": [
         {
           "year": 2026,
-          "films": 107,
-          "days": 86
+          "films": 108,
+          "days": 87
         }
       ],
       "perWeekday": [
-        22,
+        23,
         11,
         8,
         9,
@@ -40970,7 +41033,7 @@
         8,
         7,
         3,
-        3
+        4
       ],
       "monthSeries": [
         {
@@ -41019,7 +41082,7 @@
         },
         {
           "month": "2026-12",
-          "count": 3
+          "count": 4
         }
       ],
       "weekSeries": [
@@ -41327,7 +41390,7 @@
           "week": 51,
           "start": "2026-12-14",
           "end": "2026-12-20",
-          "count": 0
+          "count": 1
         },
         {
           "week": 52,
@@ -41357,7 +41420,7 @@
         },
         {
           "rating": 3,
-          "count": 31
+          "count": 32
         },
         {
           "rating": 3.5,
@@ -41406,7 +41469,7 @@
         {
           "decade": 2020,
           "label": "2020s",
-          "count": 38,
+          "count": 39,
           "averageRating": 3.5
         }
       ],
@@ -41525,47 +41588,47 @@
           "slug": "barbershop"
         },
         {
-          "n": 107,
+          "n": 108,
           "kind": "latest",
-          "date": "2026-12-13",
-          "title": "How to Rob a Bank",
+          "date": "2026-12-20",
+          "title": "Avengers: Doomsday",
           "year": "2026",
-          "rating": 2.5,
-          "url": "https://letterboxd.com/nichtlegacy/film/how-to-rob-a-bank-2026/",
+          "rating": 3,
+          "url": "https://letterboxd.com/nichtlegacy/film/avengers-doomsday/",
           "reviewed": false,
           "reviewUrl": null,
-          "filmUid": "film:1315293",
-          "lid": "TbG2",
-          "slug": "how-to-rob-a-bank-2026"
+          "filmUid": "film:903889",
+          "lid": "BVqy",
+          "slug": "avengers-doomsday"
         }
       ]
     }
   },
   "allTime": {
     "scope": "all",
-    "films": 803,
-    "entries": 869,
-    "distinctFilms": 749,
+    "films": 804,
+    "entries": 870,
+    "distinctFilms": 750,
     "firstEntry": "2020-07-03",
-    "lastEntry": "2026-12-13",
-    "spanDays": 2355,
-    "daysActive": 633,
+    "lastEntry": "2026-12-20",
+    "spanDays": 2362,
+    "daysActive": 634,
     "multiFilmDays": 178,
     "rewatches": 137,
     "liked": 89,
-    "rated": 869,
+    "rated": 870,
     "releaseBreakdown": {
-      "sameYear": 76,
+      "sameYear": 77,
       "older": 793,
       "other": 0
     },
     "watchBreakdown": {
-      "firstWatches": 732,
+      "firstWatches": 733,
       "rewatches": 137
     },
     "reviewBreakdown": {
       "reviewed": 1,
-      "notReviewed": 868
+      "notReviewed": 869
     },
     "averageRating": 3.3,
     "perDay": 0.37,
@@ -41619,12 +41682,12 @@
       },
       {
         "year": 2026,
-        "films": 107,
-        "days": 86
+        "films": 108,
+        "days": 87
       }
     ],
     "perWeekday": [
-      138,
+      139,
       122,
       107,
       105,
@@ -41644,7 +41707,7 @@
       57,
       77,
       73,
-      80
+      81
     ],
     "monthSeries": [
       {
@@ -41957,7 +42020,7 @@
       },
       {
         "month": "2026-12",
-        "count": 3
+        "count": 4
       }
     ],
     "weekSeries": [],
@@ -41980,7 +42043,7 @@
       },
       {
         "rating": 3,
-        "count": 244
+        "count": 245
       },
       {
         "rating": 3.5,
@@ -42039,7 +42102,7 @@
       {
         "decade": 2020,
         "label": "2020s",
-        "count": 154,
+        "count": 155,
         "averageRating": 3.5
       }
     ],
@@ -42924,18 +42987,18 @@
         "slug": "muppets-from-space"
       },
       {
-        "n": 869,
+        "n": 870,
         "kind": "latest",
-        "date": "2026-12-13",
-        "title": "How to Rob a Bank",
+        "date": "2026-12-20",
+        "title": "Avengers: Doomsday",
         "year": "2026",
-        "rating": 2.5,
-        "url": "https://letterboxd.com/nichtlegacy/film/how-to-rob-a-bank-2026/",
+        "rating": 3,
+        "url": "https://letterboxd.com/nichtlegacy/film/avengers-doomsday/",
         "reviewed": false,
         "reviewUrl": null,
-        "filmUid": "film:1315293",
-        "lid": "TbG2",
-        "slug": "how-to-rob-a-bank-2026"
+        "filmUid": "film:903889",
+        "lid": "BVqy",
+        "slug": "avengers-doomsday"
       }
     ]
   }
