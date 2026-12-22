@@ -6,7 +6,7 @@
     2026,
     2025
   ],
-  "generatedAt": "2026-12-21T04:43:04.308Z",
+  "generatedAt": "2026-12-22T05:59:03.030Z",
   "meta": {
     "weekStart": "sunday",
     "minYear": 2025,
@@ -24663,77 +24663,49 @@
     }
   ],
   "onThisDay": {
-    "date": "2026-12-21",
+    "date": "2026-12-22",
     "films": [
       {
-        "date": "2025-12-21",
-        "title": "Muppets from Space",
+        "date": "2025-12-22",
+        "title": "American Beauty",
         "year": "1999",
-        "rating": 2.5,
+        "rating": 3.5,
         "rewatch": false,
         "liked": false,
-        "url": "https://letterboxd.com/nichtlegacy/film/muppets-from-space/",
+        "url": "https://letterboxd.com/nichtlegacy/film/american-beauty/",
         "reviewed": false,
         "reviewUrl": null,
-        "filmUid": "film:46443",
-        "lid": "1WOO",
-        "slug": "muppets-from-space"
+        "filmUid": "film:2703",
+        "lid": "71Y",
+        "slug": "american-beauty"
       },
       {
-        "date": "2025-12-21",
-        "title": "The Secret Life of Walter Mitty",
-        "year": "2013",
+        "date": "2024-12-22",
+        "title": "Super Troopers",
+        "year": "2001",
         "rating": 3,
-        "rewatch": false,
-        "liked": false,
-        "url": "https://letterboxd.com/nichtlegacy/film/the-secret-life-of-walter-mitty-2013/",
-        "reviewed": false,
-        "reviewUrl": null,
-        "filmUid": "film:92619",
-        "lid": "3SWy",
-        "slug": "the-secret-life-of-walter-mitty-2013"
-      },
-      {
-        "date": "2024-12-21",
-        "title": "The Big Lebowski",
-        "year": "1998",
-        "rating": 4.5,
-        "rewatch": true,
-        "liked": true,
-        "url": "https://letterboxd.com/nichtlegacy/film/the-big-lebowski/1/",
-        "reviewed": false,
-        "reviewUrl": null,
-        "filmUid": "film:51935",
-        "lid": "2b6C",
-        "slug": "the-big-lebowski"
-      },
-      {
-        "date": "2024-12-21",
-        "title": "Horrible Bosses",
-        "year": "2011",
-        "rating": 2,
         "rewatch": true,
         "liked": false,
-        "url": "https://letterboxd.com/nichtlegacy/film/horrible-bosses/",
+        "url": "https://letterboxd.com/nichtlegacy/film/super-troopers/1/",
         "reviewed": false,
         "reviewUrl": null,
-        "filmUid": "film:14285",
-        "lid": "Ba2",
-        "slug": "horrible-bosses"
+        "filmUid": "film:24933",
+        "lid": "12Rs",
+        "slug": "super-troopers"
       },
       {
-        "date": "2023-12-21",
-        "title": "Jurassic World Dominion",
-        "year": "2022",
-        "rating": 2.5,
-        "rewatch": false,
+        "date": "2024-12-22",
+        "title": "The Nice Guys",
+        "year": "2016",
+        "rating": 3,
+        "rewatch": true,
         "liked": false,
-        "url": "https://letterboxd.com/nichtlegacy/film/jurassic-world-dominion/",
+        "url": "https://letterboxd.com/nichtlegacy/film/the-nice-guys/1/",
         "reviewed": false,
         "reviewUrl": null,
-        "filmUid": "film:437050",
-        "lid": "ikXW",
-        "slug": "jurassic-world-dominion"
+        "filmUid": "film:216301",
+        "lid": "94Hg",
+        "slug": "the-nice-guys"
       }
     ]
   },
