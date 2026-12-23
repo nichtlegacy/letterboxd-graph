@@ -6,7 +6,7 @@
     2026,
     2025
   ],
-  "generatedAt": "2026-12-22T05:59:03.030Z",
+  "generatedAt": "2026-12-23T05:21:11.102Z",
   "meta": {
     "weekStart": "sunday",
     "minYear": 2025,
@@ -24663,49 +24663,21 @@
     }
   ],
   "onThisDay": {
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "films": [
       {
-        "date": "2025-12-22",
-        "title": "American Beauty",
-        "year": "1999",
+        "date": "2025-12-23",
+        "title": "Scary Movie",
+        "year": "2000",
         "rating": 3.5,
-        "rewatch": false,
-        "liked": false,
-        "url": "https://letterboxd.com/nichtlegacy/film/american-beauty/",
-        "reviewed": false,
-        "reviewUrl": null,
-        "filmUid": "film:2703",
-        "lid": "71Y",
-        "slug": "american-beauty"
-      },
-      {
-        "date": "2024-12-22",
-        "title": "Super Troopers",
-        "year": "2001",
-        "rating": 3,
         "rewatch": true,
         "liked": false,
-        "url": "https://letterboxd.com/nichtlegacy/film/super-troopers/1/",
+        "url": "https://letterboxd.com/nichtlegacy/film/scary-movie-2000/1/",
         "reviewed": false,
         "reviewUrl": null,
-        "filmUid": "film:24933",
-        "lid": "12Rs",
-        "slug": "super-troopers"
-      },
-      {
-        "date": "2024-12-22",
-        "title": "The Nice Guys",
-        "year": "2016",
-        "rating": 3,
-        "rewatch": true,
-        "liked": false,
-        "url": "https://letterboxd.com/nichtlegacy/film/the-nice-guys/1/",
-        "reviewed": false,
-        "reviewUrl": null,
-        "filmUid": "film:216301",
-        "lid": "94Hg",
-        "slug": "the-nice-guys"
+        "filmUid": "film:49443",
+        "lid": "24CG",
+        "slug": "scary-movie-2000"
       }
     ]
   },
