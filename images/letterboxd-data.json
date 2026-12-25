@@ -6,7 +6,7 @@
     2026,
     2025
   ],
-  "generatedAt": "2026-12-24T05:26:27.479Z",
+  "generatedAt": "2026-12-25T05:09:28.340Z",
   "meta": {
     "weekStart": "sunday",
     "minYear": 2025,
@@ -24663,49 +24663,21 @@
     }
   ],
   "onThisDay": {
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "films": [
       {
-        "date": "2025-12-24",
-        "title": "Mardi Gras: Spring Break",
-        "year": "2011",
-        "rating": 2.5,
-        "rewatch": false,
-        "liked": false,
-        "url": "https://letterboxd.com/nichtlegacy/film/mardi-gras-spring-break/",
-        "reviewed": false,
-        "reviewUrl": null,
-        "filmUid": "film:8015",
-        "lid": "kQK",
-        "slug": "mardi-gras-spring-break"
-      },
-      {
-        "date": "2025-12-24",
-        "title": "The Royal Tenenbaums",
-        "year": "2001",
-        "rating": 3.5,
-        "rewatch": false,
-        "liked": false,
-        "url": "https://letterboxd.com/nichtlegacy/film/the-royal-tenenbaums/",
-        "reviewed": false,
-        "reviewUrl": null,
-        "filmUid": "film:47169",
-        "lid": "1YHU",
-        "slug": "the-royal-tenenbaums"
-      },
-      {
-        "date": "2024-12-24",
-        "title": "Tenacious D in The Pick of Destiny",
-        "year": "2006",
+        "date": "2025-12-25",
+        "title": "Now You See Me: Now You Don't",
+        "year": "2025",
         "rating": 3,
         "rewatch": false,
         "liked": false,
-        "url": "https://letterboxd.com/nichtlegacy/film/tenacious-d-in-the-pick-of-destiny/",
+        "url": "https://letterboxd.com/nichtlegacy/film/now-you-see-me-now-you-dont-2025/",
         "reviewed": false,
         "reviewUrl": null,
-        "filmUid": "film:50458",
-        "lid": "27go",
-        "slug": "tenacious-d-in-the-pick-of-destiny"
+        "filmUid": "film:358757",
+        "lid": "f3i2",
+        "slug": "now-you-see-me-now-you-dont-2025"
       }
     ]
   },
