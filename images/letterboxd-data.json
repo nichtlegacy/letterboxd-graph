@@ -6,7 +6,7 @@
     2026,
     2025
   ],
-  "generatedAt": "2026-12-25T05:09:28.340Z",
+  "generatedAt": "2026-12-26T05:07:52.769Z",
   "meta": {
     "weekStart": "sunday",
     "minYear": 2025,
@@ -24663,21 +24663,77 @@
     }
   ],
   "onThisDay": {
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "films": [
       {
-        "date": "2025-12-25",
-        "title": "Now You See Me: Now You Don't",
-        "year": "2025",
-        "rating": 3,
+        "date": "2025-12-26",
+        "title": "Dinner for Schmucks",
+        "year": "2010",
+        "rating": 3.5,
         "rewatch": false,
         "liked": false,
-        "url": "https://letterboxd.com/nichtlegacy/film/now-you-see-me-now-you-dont-2025/",
+        "url": "https://letterboxd.com/nichtlegacy/film/dinner-for-schmucks/",
         "reviewed": false,
         "reviewUrl": null,
-        "filmUid": "film:358757",
-        "lid": "f3i2",
-        "slug": "now-you-see-me-now-you-dont-2025"
+        "filmUid": "film:25839",
+        "lid": "15dA",
+        "slug": "dinner-for-schmucks"
+      },
+      {
+        "date": "2024-12-26",
+        "title": "Half Baked",
+        "year": "1998",
+        "rating": 4.5,
+        "rewatch": true,
+        "liked": false,
+        "url": "https://letterboxd.com/nichtlegacy/film/half-baked/7/",
+        "reviewed": false,
+        "reviewUrl": null,
+        "filmUid": "film:47108",
+        "lid": "1Yy4",
+        "slug": "half-baked"
+      },
+      {
+        "date": "2024-12-26",
+        "title": "Good Burger",
+        "year": "1997",
+        "rating": 3.5,
+        "rewatch": true,
+        "liked": false,
+        "url": "https://letterboxd.com/nichtlegacy/film/good-burger/1/",
+        "reviewed": false,
+        "reviewUrl": null,
+        "filmUid": "film:42794",
+        "lid": "1Nkg",
+        "slug": "good-burger"
+      },
+      {
+        "date": "2024-12-26",
+        "title": "Smiley Face",
+        "year": "2007",
+        "rating": 4,
+        "rewatch": true,
+        "liked": true,
+        "url": "https://letterboxd.com/nichtlegacy/film/smiley-face/3/",
+        "reviewed": false,
+        "reviewUrl": null,
+        "filmUid": "film:44082",
+        "lid": "1QG0",
+        "slug": "smiley-face"
+      },
+      {
+        "date": "2024-12-26",
+        "title": "Die Hard",
+        "year": "1988",
+        "rating": 3.5,
+        "rewatch": false,
+        "liked": true,
+        "url": "https://letterboxd.com/nichtlegacy/film/die-hard/",
+        "reviewed": false,
+        "reviewUrl": null,
+        "filmUid": "film:51556",
+        "lid": "2a7u",
+        "slug": "die-hard"
       }
     ]
   },
