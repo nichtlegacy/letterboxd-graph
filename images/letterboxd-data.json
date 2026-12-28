@@ -6,7 +6,7 @@
     2026,
     2025
   ],
-  "generatedAt": "2026-12-27T04:55:11.419Z",
+  "generatedAt": "2026-12-28T05:24:00.872Z",
   "meta": {
     "weekStart": "sunday",
     "minYear": 2025,
@@ -18,8 +18,8 @@
     "maxCount": 5
   },
   "stats": {
-    "films": 511,
-    "daysActive": 354,
+    "films": 512,
+    "daysActive": 355,
     "streak": 34,
     "streakFilms": 53,
     "rewatches": 84,
@@ -15133,10 +15133,24 @@
       "date": "2026-12-27",
       "week": 104,
       "weekday": 0,
-      "count": 0,
-      "ratingAvg": null,
-      "films": [],
-      "level": 0,
+      "count": 1,
+      "ratingAvg": 3.5,
+      "films": [
+        {
+          "title": "Midsommar",
+          "year": "2019",
+          "rating": 3.5,
+          "rewatch": false,
+          "liked": false,
+          "url": "https://letterboxd.com/nichtlegacy/film/midsommar/",
+          "reviewed": false,
+          "reviewUrl": null,
+          "filmUid": "film:459564",
+          "lid": "jhxe",
+          "slug": "midsommar"
+        }
+      ],
+      "level": 1,
       "inRange": true,
       "url": "https://letterboxd.com/nichtlegacy/diary/films/for/2026/12/27/"
     },
@@ -24660,70 +24674,91 @@
         }
       ],
       "url": "https://letterboxd.com/nichtlegacy/diary/films/for/2026/12/20/"
+    },
+    {
+      "date": "2026-12-27",
+      "count": 1,
+      "ratingAvg": 3.5,
+      "films": [
+        {
+          "title": "Midsommar",
+          "year": "2019",
+          "rating": 3.5,
+          "rewatch": false,
+          "liked": false,
+          "url": "https://letterboxd.com/nichtlegacy/film/midsommar/",
+          "reviewed": false,
+          "reviewUrl": null,
+          "filmUid": "film:459564",
+          "lid": "jhxe",
+          "slug": "midsommar"
+        }
+      ],
+      "url": "https://letterboxd.com/nichtlegacy/diary/films/for/2026/12/27/"
     }
   ],
   "onThisDay": {
-    "date": "2026-12-27",
+    "date": "2026-12-28",
     "films": [
       {
-        "date": "2025-12-27",
-        "title": "Rat Race",
-        "year": "2001",
-        "rating": 3.5,
-        "rewatch": false,
-        "liked": false,
-        "url": "https://letterboxd.com/nichtlegacy/film/rat-race/",
-        "reviewed": false,
-        "reviewUrl": null,
-        "filmUid": "film:46738",
-        "lid": "1XAo",
-        "slug": "rat-race"
-      },
-      {
-        "date": "2024-12-27",
-        "title": "Wet Hot American Summer",
-        "year": "2001",
+        "date": "2025-12-28",
+        "title": "Mardi Gras: Spring Break",
+        "year": "2011",
         "rating": 2.5,
         "rewatch": true,
         "liked": false,
-        "url": "https://letterboxd.com/nichtlegacy/film/wet-hot-american-summer/1/",
+        "url": "https://letterboxd.com/nichtlegacy/film/mardi-gras-spring-break/1/",
         "reviewed": false,
         "reviewUrl": null,
-        "filmUid": "film:50465",
-        "lid": "27hw",
-        "slug": "wet-hot-american-summer"
+        "filmUid": "film:8015",
+        "lid": "kQK",
+        "slug": "mardi-gras-spring-break"
       },
       {
-        "date": "2024-12-27",
-        "title": "Smile 2",
-        "year": "2024",
-        "rating": 3,
-        "rewatch": false,
-        "liked": false,
-        "url": "https://letterboxd.com/nichtlegacy/film/smile-2-2024/",
-        "reviewed": false,
-        "reviewUrl": null,
-        "filmUid": "film:992360",
-        "lid": "FDA4",
-        "slug": "smile-2-2024"
-      },
-      {
-        "date": "2023-12-27",
-        "title": "Horrible Bosses",
-        "year": "2011",
+        "date": "2021-12-28",
+        "title": "Crazy for Fixi",
+        "year": "2016",
         "rating": 2,
         "rewatch": false,
         "liked": false,
-        "url": "https://letterboxd.com/nichtlegacy/film/horrible-bosses/1/",
+        "url": "https://letterboxd.com/nichtlegacy/film/crazy-for-fixi/",
         "reviewed": false,
         "reviewUrl": null,
-        "filmUid": "film:14285",
-        "lid": "Ba2",
-        "slug": "horrible-bosses"
+        "filmUid": "film:337068",
+        "lid": "e8RO",
+        "slug": "crazy-for-fixi"
+      },
+      {
+        "date": "2021-12-28",
+        "title": "Passengers",
+        "year": "2016",
+        "rating": 4,
+        "rewatch": false,
+        "liked": false,
+        "url": "https://letterboxd.com/nichtlegacy/film/passengers-2016/",
+        "reviewed": false,
+        "reviewUrl": null,
+        "filmUid": "film:198992",
+        "lid": "8lFu",
+        "slug": "passengers-2016"
       }
     ]
   },
   "recent": [
+    {
+      "date": "2026-12-27",
+      "title": "Midsommar",
+      "year": "2019",
+      "rating": 3.5,
+      "rewatch": false,
+      "liked": false,
+      "url": "https://letterboxd.com/nichtlegacy/film/midsommar/",
+      "reviewed": false,
+      "reviewUrl": null,
+      "filmUid": "film:459564",
+      "lid": "jhxe",
+      "slug": "midsommar"
+    },
     {
       "date": "2026-12-20",
       "title": "Avengers: Doomsday",
@@ -24933,23 +24968,23 @@
       "filmUid": "film:45203",
       "lid": "1TAO",
       "slug": "rushmore"
-    },
-    {
-      "date": "2026-09-27",
-      "title": "The Ballad of Buster Scruggs",
-      "year": "2018",
-      "rating": 2.5,
-      "rewatch": false,
-      "liked": false,
-      "url": "https://letterboxd.com/nichtlegacy/film/the-ballad-of-buster-scruggs/",
-      "reviewed": false,
-      "reviewUrl": null,
-      "filmUid": "film:467061",
-      "lid": "jB2q",
-      "slug": "the-ballad-of-buster-scruggs"
     }
   ],
   "diary": [
+    {
+      "date": "2026-12-27",
+      "title": "Midsommar",
+      "year": "2019",
+      "rating": 3.5,
+      "rewatch": false,
+      "liked": false,
+      "url": "https://letterboxd.com/nichtlegacy/film/midsommar/",
+      "reviewed": false,
+      "reviewUrl": null,
+      "filmUid": "film:459564",
+      "lid": "jhxe",
+      "slug": "midsommar"
+    },
     {
       "date": "2026-12-20",
       "title": "Avengers: Doomsday",
@@ -40949,33 +40984,33 @@
     "2026": {
       "scope": "year",
       "films": null,
-      "entries": 108,
-      "distinctFilms": 103,
+      "entries": 109,
+      "distinctFilms": 104,
       "firstEntry": "2026-01-01",
-      "lastEntry": "2026-12-20",
-      "spanDays": 354,
-      "daysActive": 87,
+      "lastEntry": "2026-12-27",
+      "spanDays": 361,
+      "daysActive": 88,
       "multiFilmDays": 14,
       "rewatches": 25,
       "liked": 7,
-      "rated": 108,
+      "rated": 109,
       "releaseBreakdown": {
         "sameYear": 17,
-        "older": 91,
+        "older": 92,
         "other": 0
       },
       "watchBreakdown": {
-        "firstWatches": 83,
+        "firstWatches": 84,
         "rewatches": 25
       },
       "reviewBreakdown": {
         "reviewed": 0,
-        "notReviewed": 108
+        "notReviewed": 109
       },
       "averageRating": 3.2,
-      "perDay": 0.31,
+      "perDay": 0.3,
       "perWeek": 2.1,
-      "perMonth": 9.3,
+      "perMonth": 9.2,
       "streak": {
         "length": 6,
         "startDate": "2026-03-28",
@@ -40994,12 +41029,12 @@
       "perYear": [
         {
           "year": 2026,
-          "films": 108,
-          "days": 87
+          "films": 109,
+          "days": 88
         }
       ],
       "perWeekday": [
-        23,
+        24,
         11,
         8,
         9,
@@ -41019,7 +41054,7 @@
         8,
         7,
         3,
-        4
+        5
       ],
       "monthSeries": [
         {
@@ -41068,7 +41103,7 @@
         },
         {
           "month": "2026-12",
-          "count": 4
+          "count": 5
         }
       ],
       "weekSeries": [
@@ -41382,7 +41417,7 @@
           "week": 52,
           "start": "2026-12-21",
           "end": "2026-12-27",
-          "count": 0
+          "count": 1
         },
         {
           "week": 53,
@@ -41410,7 +41445,7 @@
         },
         {
           "rating": 3.5,
-          "count": 25
+          "count": 26
         },
         {
           "rating": 4,
@@ -41449,7 +41484,7 @@
         {
           "decade": 2010,
           "label": "2010s",
-          "count": 19,
+          "count": 20,
           "averageRating": 3
         },
         {
@@ -41574,47 +41609,47 @@
           "slug": "barbershop"
         },
         {
-          "n": 108,
+          "n": 109,
           "kind": "latest",
-          "date": "2026-12-20",
-          "title": "Avengers: Doomsday",
-          "year": "2026",
-          "rating": 3,
-          "url": "https://letterboxd.com/nichtlegacy/film/avengers-doomsday/",
+          "date": "2026-12-27",
+          "title": "Midsommar",
+          "year": "2019",
+          "rating": 3.5,
+          "url": "https://letterboxd.com/nichtlegacy/film/midsommar/",
           "reviewed": false,
           "reviewUrl": null,
-          "filmUid": "film:903889",
-          "lid": "BVqy",
-          "slug": "avengers-doomsday"
+          "filmUid": "film:459564",
+          "lid": "jhxe",
+          "slug": "midsommar"
         }
       ]
     }
   },
   "allTime": {
     "scope": "all",
-    "films": 804,
-    "entries": 870,
-    "distinctFilms": 750,
+    "films": 805,
+    "entries": 871,
+    "distinctFilms": 751,
     "firstEntry": "2020-07-03",
-    "lastEntry": "2026-12-20",
-    "spanDays": 2362,
-    "daysActive": 634,
+    "lastEntry": "2026-12-27",
+    "spanDays": 2369,
+    "daysActive": 635,
     "multiFilmDays": 178,
     "rewatches": 137,
     "liked": 89,
-    "rated": 870,
+    "rated": 871,
     "releaseBreakdown": {
       "sameYear": 77,
-      "older": 793,
+      "older": 794,
       "other": 0
     },
     "watchBreakdown": {
-      "firstWatches": 733,
+      "firstWatches": 734,
       "rewatches": 137
     },
     "reviewBreakdown": {
       "reviewed": 1,
-      "notReviewed": 869
+      "notReviewed": 870
     },
     "averageRating": 3.3,
     "perDay": 0.37,
@@ -41668,12 +41703,12 @@
       },
       {
         "year": 2026,
-        "films": 108,
-        "days": 87
+        "films": 109,
+        "days": 88
       }
     ],
     "perWeekday": [
-      139,
+      140,
       122,
       107,
       105,
@@ -41693,7 +41728,7 @@
       57,
       77,
       73,
-      81
+      82
     ],
     "monthSeries": [
       {
@@ -42006,7 +42041,7 @@
       },
       {
         "month": "2026-12",
-        "count": 4
+        "count": 5
       }
     ],
     "weekSeries": [],
@@ -42033,7 +42068,7 @@
       },
       {
         "rating": 3.5,
-        "count": 193
+        "count": 194
       },
       {
         "rating": 4,
@@ -42082,7 +42117,7 @@
       {
         "decade": 2010,
         "label": "2010s",
-        "count": 245,
+        "count": 246,
         "averageRating": 3
       },
       {
@@ -42973,18 +43008,18 @@
         "slug": "muppets-from-space"
       },
       {
-        "n": 870,
+        "n": 871,
         "kind": "latest",
-        "date": "2026-12-20",
-        "title": "Avengers: Doomsday",
-        "year": "2026",
-        "rating": 3,
-        "url": "https://letterboxd.com/nichtlegacy/film/avengers-doomsday/",
+        "date": "2026-12-27",
+        "title": "Midsommar",
+        "year": "2019",
+        "rating": 3.5,
+        "url": "https://letterboxd.com/nichtlegacy/film/midsommar/",
         "reviewed": false,
         "reviewUrl": null,
-        "filmUid": "film:903889",
-        "lid": "BVqy",
-        "slug": "avengers-doomsday"
+        "filmUid": "film:459564",
+        "lid": "jhxe",
+        "slug": "midsommar"
       }
     ]
   }
