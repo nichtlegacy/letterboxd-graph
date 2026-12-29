@@ -342,6 +342,12 @@
       "runtime": 147,
       "averageRating": 3.73,
       "fetchedAt": "2026-12-28T05:24:01.530Z"
+    },
+    "https://letterboxd.com/film/the-hunger-games-sunrise-on-the-reaping/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/1/8/2/6/9/2/1182692-the-hunger-games-sunrise-on-the-reaping-0-600-0-900-crop.jpg?v=91001efc76",
+      "runtime": 159,
+      "averageRating": 3.87,
+      "fetchedAt": "2026-12-29T06:27:22.338Z"
     }
   }
 }

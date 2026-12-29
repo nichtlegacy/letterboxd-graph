@@ -6,7 +6,7 @@
     2026,
     2025
   ],
-  "generatedAt": "2026-12-28T05:24:00.872Z",
+  "generatedAt": "2026-12-29T06:27:21.972Z",
   "meta": {
     "weekStart": "sunday",
     "minYear": 2025,
@@ -18,8 +18,8 @@
     "maxCount": 5
   },
   "stats": {
-    "films": 512,
-    "daysActive": 355,
+    "films": 513,
+    "daysActive": 356,
     "streak": 34,
     "streakFilms": 53,
     "rewatches": 84,
@@ -15158,10 +15158,24 @@
       "date": "2026-12-28",
       "week": 104,
       "weekday": 1,
-      "count": 0,
-      "ratingAvg": null,
-      "films": [],
-      "level": 0,
+      "count": 1,
+      "ratingAvg": 3.5,
+      "films": [
+        {
+          "title": "The Hunger Games: Sunrise on the Reaping",
+          "year": "2026",
+          "rating": 3.5,
+          "rewatch": false,
+          "liked": false,
+          "url": "https://letterboxd.com/nichtlegacy/film/the-hunger-games-sunrise-on-the-reaping/",
+          "reviewed": false,
+          "reviewUrl": null,
+          "filmUid": "film:1182692",
+          "lid": "NCIM",
+          "slug": "the-hunger-games-sunrise-on-the-reaping"
+        }
+      ],
+      "level": 1,
       "inRange": true,
       "url": "https://letterboxd.com/nichtlegacy/diary/films/for/2026/12/28/"
     },
@@ -24695,56 +24709,105 @@
         }
       ],
       "url": "https://letterboxd.com/nichtlegacy/diary/films/for/2026/12/27/"
+    },
+    {
+      "date": "2026-12-28",
+      "count": 1,
+      "ratingAvg": 3.5,
+      "films": [
+        {
+          "title": "The Hunger Games: Sunrise on the Reaping",
+          "year": "2026",
+          "rating": 3.5,
+          "rewatch": false,
+          "liked": false,
+          "url": "https://letterboxd.com/nichtlegacy/film/the-hunger-games-sunrise-on-the-reaping/",
+          "reviewed": false,
+          "reviewUrl": null,
+          "filmUid": "film:1182692",
+          "lid": "NCIM",
+          "slug": "the-hunger-games-sunrise-on-the-reaping"
+        }
+      ],
+      "url": "https://letterboxd.com/nichtlegacy/diary/films/for/2026/12/28/"
     }
   ],
   "onThisDay": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "films": [
       {
-        "date": "2025-12-28",
-        "title": "Mardi Gras: Spring Break",
-        "year": "2011",
-        "rating": 2.5,
-        "rewatch": true,
-        "liked": false,
-        "url": "https://letterboxd.com/nichtlegacy/film/mardi-gras-spring-break/1/",
-        "reviewed": false,
-        "reviewUrl": null,
-        "filmUid": "film:8015",
-        "lid": "kQK",
-        "slug": "mardi-gras-spring-break"
-      },
-      {
-        "date": "2021-12-28",
-        "title": "Crazy for Fixi",
-        "year": "2016",
-        "rating": 2,
-        "rewatch": false,
-        "liked": false,
-        "url": "https://letterboxd.com/nichtlegacy/film/crazy-for-fixi/",
-        "reviewed": false,
-        "reviewUrl": null,
-        "filmUid": "film:337068",
-        "lid": "e8RO",
-        "slug": "crazy-for-fixi"
-      },
-      {
-        "date": "2021-12-28",
-        "title": "Passengers",
-        "year": "2016",
+        "date": "2025-12-29",
+        "title": "No More School",
+        "year": "2000",
         "rating": 4,
         "rewatch": false,
         "liked": false,
-        "url": "https://letterboxd.com/nichtlegacy/film/passengers-2016/",
+        "url": "https://letterboxd.com/nichtlegacy/film/no-more-school/",
         "reviewed": false,
         "reviewUrl": null,
-        "filmUid": "film:198992",
-        "lid": "8lFu",
-        "slug": "passengers-2016"
+        "filmUid": "film:47035",
+        "lid": "1Ymi",
+        "slug": "no-more-school"
+      },
+      {
+        "date": "2025-12-29",
+        "title": "David Holmes: The Boy Who Lived",
+        "year": "2023",
+        "rating": 4,
+        "rewatch": false,
+        "liked": false,
+        "url": "https://letterboxd.com/nichtlegacy/film/david-holmes-the-boy-who-lived/",
+        "reviewed": false,
+        "reviewUrl": null,
+        "filmUid": "film:1076653",
+        "lid": "JaRI",
+        "slug": "david-holmes-the-boy-who-lived"
+      },
+      {
+        "date": "2024-12-29",
+        "title": "Lethal Seduction",
+        "year": "2015",
+        "rating": 1,
+        "rewatch": false,
+        "liked": false,
+        "url": "https://letterboxd.com/nichtlegacy/film/lethal-seduction-2015/",
+        "reviewed": false,
+        "reviewUrl": null,
+        "filmUid": "film:278664",
+        "lid": "bGVO",
+        "slug": "lethal-seduction-2015"
+      },
+      {
+        "date": "2023-12-29",
+        "title": "Spider-Man: Homecoming",
+        "year": "2017",
+        "rating": 4,
+        "rewatch": false,
+        "liked": true,
+        "url": "https://letterboxd.com/nichtlegacy/film/spider-man-homecoming/",
+        "reviewed": false,
+        "reviewUrl": null,
+        "filmUid": "film:242710",
+        "lid": "aboM",
+        "slug": "spider-man-homecoming"
       }
     ]
   },
   "recent": [
+    {
+      "date": "2026-12-28",
+      "title": "The Hunger Games: Sunrise on the Reaping",
+      "year": "2026",
+      "rating": 3.5,
+      "rewatch": false,
+      "liked": false,
+      "url": "https://letterboxd.com/nichtlegacy/film/the-hunger-games-sunrise-on-the-reaping/",
+      "reviewed": false,
+      "reviewUrl": null,
+      "filmUid": "film:1182692",
+      "lid": "NCIM",
+      "slug": "the-hunger-games-sunrise-on-the-reaping"
+    },
     {
       "date": "2026-12-27",
       "title": "Midsommar",
@@ -24954,23 +25017,23 @@
       "filmUid": "film:46198",
       "lid": "1Wbi",
       "slug": "next-friday"
-    },
-    {
-      "date": "2026-09-28",
-      "title": "Rushmore",
-      "year": "1998",
-      "rating": 2.5,
-      "rewatch": false,
-      "liked": false,
-      "url": "https://letterboxd.com/nichtlegacy/film/rushmore/",
-      "reviewed": false,
-      "reviewUrl": null,
-      "filmUid": "film:45203",
-      "lid": "1TAO",
-      "slug": "rushmore"
     }
   ],
   "diary": [
+    {
+      "date": "2026-12-28",
+      "title": "The Hunger Games: Sunrise on the Reaping",
+      "year": "2026",
+      "rating": 3.5,
+      "rewatch": false,
+      "liked": false,
+      "url": "https://letterboxd.com/nichtlegacy/film/the-hunger-games-sunrise-on-the-reaping/",
+      "reviewed": false,
+      "reviewUrl": null,
+      "filmUid": "film:1182692",
+      "lid": "NCIM",
+      "slug": "the-hunger-games-sunrise-on-the-reaping"
+    },
     {
       "date": "2026-12-27",
       "title": "Midsommar",
@@ -40984,28 +41047,28 @@
     "2026": {
       "scope": "year",
       "films": null,
-      "entries": 109,
-      "distinctFilms": 104,
+      "entries": 110,
+      "distinctFilms": 105,
       "firstEntry": "2026-01-01",
-      "lastEntry": "2026-12-27",
-      "spanDays": 361,
-      "daysActive": 88,
+      "lastEntry": "2026-12-28",
+      "spanDays": 362,
+      "daysActive": 89,
       "multiFilmDays": 14,
       "rewatches": 25,
       "liked": 7,
-      "rated": 109,
+      "rated": 110,
       "releaseBreakdown": {
-        "sameYear": 17,
+        "sameYear": 18,
         "older": 92,
         "other": 0
       },
       "watchBreakdown": {
-        "firstWatches": 84,
+        "firstWatches": 85,
         "rewatches": 25
       },
       "reviewBreakdown": {
         "reviewed": 0,
-        "notReviewed": 109
+        "notReviewed": 110
       },
       "averageRating": 3.2,
       "perDay": 0.3,
@@ -41029,13 +41092,13 @@
       "perYear": [
         {
           "year": 2026,
-          "films": 109,
-          "days": 88
+          "films": 110,
+          "days": 89
         }
       ],
       "perWeekday": [
         24,
-        11,
+        12,
         8,
         9,
         10,
@@ -41054,7 +41117,7 @@
         8,
         7,
         3,
-        5
+        6
       ],
       "monthSeries": [
         {
@@ -41103,7 +41166,7 @@
         },
         {
           "month": "2026-12",
-          "count": 5
+          "count": 6
         }
       ],
       "weekSeries": [
@@ -41423,7 +41486,7 @@
           "week": 53,
           "start": "2026-12-28",
           "end": "2027-01-03",
-          "count": 0
+          "count": 1
         }
       ],
       "ratings": [
@@ -41445,7 +41508,7 @@
         },
         {
           "rating": 3.5,
-          "count": 26
+          "count": 27
         },
         {
           "rating": 4,
@@ -41490,7 +41553,7 @@
         {
           "decade": 2020,
           "label": "2020s",
-          "count": 39,
+          "count": 40,
           "averageRating": 3.5
         }
       ],
@@ -41609,47 +41672,47 @@
           "slug": "barbershop"
         },
         {
-          "n": 109,
+          "n": 110,
           "kind": "latest",
-          "date": "2026-12-27",
-          "title": "Midsommar",
-          "year": "2019",
+          "date": "2026-12-28",
+          "title": "The Hunger Games: Sunrise on the Reaping",
+          "year": "2026",
           "rating": 3.5,
-          "url": "https://letterboxd.com/nichtlegacy/film/midsommar/",
+          "url": "https://letterboxd.com/nichtlegacy/film/the-hunger-games-sunrise-on-the-reaping/",
           "reviewed": false,
           "reviewUrl": null,
-          "filmUid": "film:459564",
-          "lid": "jhxe",
-          "slug": "midsommar"
+          "filmUid": "film:1182692",
+          "lid": "NCIM",
+          "slug": "the-hunger-games-sunrise-on-the-reaping"
         }
       ]
     }
   },
   "allTime": {
     "scope": "all",
-    "films": 805,
-    "entries": 871,
-    "distinctFilms": 751,
+    "films": 806,
+    "entries": 872,
+    "distinctFilms": 752,
     "firstEntry": "2020-07-03",
-    "lastEntry": "2026-12-27",
-    "spanDays": 2369,
-    "daysActive": 635,
+    "lastEntry": "2026-12-28",
+    "spanDays": 2370,
+    "daysActive": 636,
     "multiFilmDays": 178,
     "rewatches": 137,
     "liked": 89,
-    "rated": 871,
+    "rated": 872,
     "releaseBreakdown": {
-      "sameYear": 77,
+      "sameYear": 78,
       "older": 794,
       "other": 0
     },
     "watchBreakdown": {
-      "firstWatches": 734,
+      "firstWatches": 735,
       "rewatches": 137
     },
     "reviewBreakdown": {
       "reviewed": 1,
-      "notReviewed": 870
+      "notReviewed": 871
     },
     "averageRating": 3.3,
     "perDay": 0.37,
@@ -41703,13 +41766,13 @@
       },
       {
         "year": 2026,
-        "films": 109,
-        "days": 88
+        "films": 110,
+        "days": 89
       }
     ],
     "perWeekday": [
       140,
-      122,
+      123,
       107,
       105,
       116,
@@ -41728,7 +41791,7 @@
       57,
       77,
       73,
-      82
+      83
     ],
     "monthSeries": [
       {
@@ -42041,7 +42104,7 @@
       },
       {
         "month": "2026-12",
-        "count": 5
+        "count": 6
       }
     ],
     "weekSeries": [],
@@ -42068,7 +42131,7 @@
       },
       {
         "rating": 3.5,
-        "count": 194
+        "count": 195
       },
       {
         "rating": 4,
@@ -42123,7 +42186,7 @@
       {
         "decade": 2020,
         "label": "2020s",
-        "count": 155,
+        "count": 156,
         "averageRating": 3.5
       }
     ],
@@ -43008,18 +43071,18 @@
         "slug": "muppets-from-space"
       },
       {
-        "n": 871,
+        "n": 872,
         "kind": "latest",
-        "date": "2026-12-27",
-        "title": "Midsommar",
-        "year": "2019",
+        "date": "2026-12-28",
+        "title": "The Hunger Games: Sunrise on the Reaping",
+        "year": "2026",
         "rating": 3.5,
-        "url": "https://letterboxd.com/nichtlegacy/film/midsommar/",
+        "url": "https://letterboxd.com/nichtlegacy/film/the-hunger-games-sunrise-on-the-reaping/",
         "reviewed": false,
         "reviewUrl": null,
-        "filmUid": "film:459564",
-        "lid": "jhxe",
-        "slug": "midsommar"
+        "filmUid": "film:1182692",
+        "lid": "NCIM",
+        "slug": "the-hunger-games-sunrise-on-the-reaping"
       }
     ]
   }
