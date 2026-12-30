@@ -348,6 +348,12 @@
       "runtime": 159,
       "averageRating": 3.87,
       "fetchedAt": "2026-12-29T06:27:22.338Z"
+    },
+    "https://letterboxd.com/film/dune-part-three/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/0/5/7/4/6/1/1057461-dune-part-three-0-600-0-900-crop.jpg?v=f577c5b9e7",
+      "runtime": 151,
+      "averageRating": 4.09,
+      "fetchedAt": "2026-12-30T05:33:52.716Z"
     }
   }
 }

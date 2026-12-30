@@ -6,7 +6,7 @@
     2026,
     2025
   ],
-  "generatedAt": "2026-12-29T06:27:21.972Z",
+  "generatedAt": "2026-12-30T05:33:52.390Z",
   "meta": {
     "weekStart": "sunday",
     "minYear": 2025,
@@ -18,8 +18,8 @@
     "maxCount": 5
   },
   "stats": {
-    "films": 513,
-    "daysActive": 356,
+    "films": 514,
+    "daysActive": 357,
     "streak": 34,
     "streakFilms": 53,
     "rewatches": 84,
@@ -15183,10 +15183,24 @@
       "date": "2026-12-29",
       "week": 104,
       "weekday": 2,
-      "count": 0,
-      "ratingAvg": null,
-      "films": [],
-      "level": 0,
+      "count": 1,
+      "ratingAvg": 3.5,
+      "films": [
+        {
+          "title": "Dune: Part Three",
+          "year": "2026",
+          "rating": 3.5,
+          "rewatch": false,
+          "liked": false,
+          "url": "https://letterboxd.com/nichtlegacy/film/dune-part-three/",
+          "reviewed": false,
+          "reviewUrl": null,
+          "filmUid": "film:1057461",
+          "lid": "ImWe",
+          "slug": "dune-part-three"
+        }
+      ],
+      "level": 1,
       "inRange": true,
       "url": "https://letterboxd.com/nichtlegacy/diary/films/for/2026/12/29/"
     },
@@ -24730,70 +24744,77 @@
         }
       ],
       "url": "https://letterboxd.com/nichtlegacy/diary/films/for/2026/12/28/"
+    },
+    {
+      "date": "2026-12-29",
+      "count": 1,
+      "ratingAvg": 3.5,
+      "films": [
+        {
+          "title": "Dune: Part Three",
+          "year": "2026",
+          "rating": 3.5,
+          "rewatch": false,
+          "liked": false,
+          "url": "https://letterboxd.com/nichtlegacy/film/dune-part-three/",
+          "reviewed": false,
+          "reviewUrl": null,
+          "filmUid": "film:1057461",
+          "lid": "ImWe",
+          "slug": "dune-part-three"
+        }
+      ],
+      "url": "https://letterboxd.com/nichtlegacy/diary/films/for/2026/12/29/"
     }
   ],
   "onThisDay": {
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "films": [
       {
-        "date": "2025-12-29",
-        "title": "No More School",
-        "year": "2000",
-        "rating": 4,
+        "date": "2025-12-30",
+        "title": "Soloalbum",
+        "year": "2003",
+        "rating": 2.5,
         "rewatch": false,
         "liked": false,
-        "url": "https://letterboxd.com/nichtlegacy/film/no-more-school/",
+        "url": "https://letterboxd.com/nichtlegacy/film/soloalbum/",
         "reviewed": false,
         "reviewUrl": null,
-        "filmUid": "film:47035",
-        "lid": "1Ymi",
-        "slug": "no-more-school"
+        "filmUid": "film:47297",
+        "lid": "1Z2y",
+        "slug": "soloalbum"
       },
       {
-        "date": "2025-12-29",
-        "title": "David Holmes: The Boy Who Lived",
-        "year": "2023",
-        "rating": 4,
+        "date": "2024-12-30",
+        "title": "Jay and Silent Bob Strike Back",
+        "year": "2001",
+        "rating": 3,
         "rewatch": false,
         "liked": false,
-        "url": "https://letterboxd.com/nichtlegacy/film/david-holmes-the-boy-who-lived/",
+        "url": "https://letterboxd.com/nichtlegacy/film/jay-and-silent-bob-strike-back/",
         "reviewed": false,
         "reviewUrl": null,
-        "filmUid": "film:1076653",
-        "lid": "JaRI",
-        "slug": "david-holmes-the-boy-who-lived"
-      },
-      {
-        "date": "2024-12-29",
-        "title": "Lethal Seduction",
-        "year": "2015",
-        "rating": 1,
-        "rewatch": false,
-        "liked": false,
-        "url": "https://letterboxd.com/nichtlegacy/film/lethal-seduction-2015/",
-        "reviewed": false,
-        "reviewUrl": null,
-        "filmUid": "film:278664",
-        "lid": "bGVO",
-        "slug": "lethal-seduction-2015"
-      },
-      {
-        "date": "2023-12-29",
-        "title": "Spider-Man: Homecoming",
-        "year": "2017",
-        "rating": 4,
-        "rewatch": false,
-        "liked": true,
-        "url": "https://letterboxd.com/nichtlegacy/film/spider-man-homecoming/",
-        "reviewed": false,
-        "reviewUrl": null,
-        "filmUid": "film:242710",
-        "lid": "aboM",
-        "slug": "spider-man-homecoming"
+        "filmUid": "film:50355",
+        "lid": "26ZM",
+        "slug": "jay-and-silent-bob-strike-back"
       }
     ]
   },
   "recent": [
+    {
+      "date": "2026-12-29",
+      "title": "Dune: Part Three",
+      "year": "2026",
+      "rating": 3.5,
+      "rewatch": false,
+      "liked": false,
+      "url": "https://letterboxd.com/nichtlegacy/film/dune-part-three/",
+      "reviewed": false,
+      "reviewUrl": null,
+      "filmUid": "film:1057461",
+      "lid": "ImWe",
+      "slug": "dune-part-three"
+    },
     {
       "date": "2026-12-28",
       "title": "The Hunger Games: Sunrise on the Reaping",
@@ -25003,23 +25024,23 @@
       "filmUid": "film:1125033",
       "lid": "LcIW",
       "slug": "roofman"
-    },
-    {
-      "date": "2026-10-16",
-      "title": "Next Friday",
-      "year": "2000",
-      "rating": 2.5,
-      "rewatch": false,
-      "liked": false,
-      "url": "https://letterboxd.com/nichtlegacy/film/next-friday/",
-      "reviewed": false,
-      "reviewUrl": null,
-      "filmUid": "film:46198",
-      "lid": "1Wbi",
-      "slug": "next-friday"
     }
   ],
   "diary": [
+    {
+      "date": "2026-12-29",
+      "title": "Dune: Part Three",
+      "year": "2026",
+      "rating": 3.5,
+      "rewatch": false,
+      "liked": false,
+      "url": "https://letterboxd.com/nichtlegacy/film/dune-part-three/",
+      "reviewed": false,
+      "reviewUrl": null,
+      "filmUid": "film:1057461",
+      "lid": "ImWe",
+      "slug": "dune-part-three"
+    },
     {
       "date": "2026-12-28",
       "title": "The Hunger Games: Sunrise on the Reaping",
@@ -41047,33 +41068,33 @@
     "2026": {
       "scope": "year",
       "films": null,
-      "entries": 110,
-      "distinctFilms": 105,
+      "entries": 111,
+      "distinctFilms": 106,
       "firstEntry": "2026-01-01",
-      "lastEntry": "2026-12-28",
-      "spanDays": 362,
-      "daysActive": 89,
+      "lastEntry": "2026-12-29",
+      "spanDays": 363,
+      "daysActive": 90,
       "multiFilmDays": 14,
       "rewatches": 25,
       "liked": 7,
-      "rated": 110,
+      "rated": 111,
       "releaseBreakdown": {
-        "sameYear": 18,
+        "sameYear": 19,
         "older": 92,
         "other": 0
       },
       "watchBreakdown": {
-        "firstWatches": 85,
+        "firstWatches": 86,
         "rewatches": 25
       },
       "reviewBreakdown": {
         "reviewed": 0,
-        "notReviewed": 110
+        "notReviewed": 111
       },
       "averageRating": 3.2,
-      "perDay": 0.3,
+      "perDay": 0.31,
       "perWeek": 2.1,
-      "perMonth": 9.2,
+      "perMonth": 9.3,
       "streak": {
         "length": 6,
         "startDate": "2026-03-28",
@@ -41092,14 +41113,14 @@
       "perYear": [
         {
           "year": 2026,
-          "films": 110,
-          "days": 89
+          "films": 111,
+          "days": 90
         }
       ],
       "perWeekday": [
         24,
         12,
-        8,
+        9,
         9,
         10,
         20,
@@ -41117,7 +41138,7 @@
         8,
         7,
         3,
-        6
+        7
       ],
       "monthSeries": [
         {
@@ -41166,7 +41187,7 @@
         },
         {
           "month": "2026-12",
-          "count": 6
+          "count": 7
         }
       ],
       "weekSeries": [
@@ -41486,7 +41507,7 @@
           "week": 53,
           "start": "2026-12-28",
           "end": "2027-01-03",
-          "count": 1
+          "count": 2
         }
       ],
       "ratings": [
@@ -41508,7 +41529,7 @@
         },
         {
           "rating": 3.5,
-          "count": 27
+          "count": 28
         },
         {
           "rating": 4,
@@ -41553,7 +41574,7 @@
         {
           "decade": 2020,
           "label": "2020s",
-          "count": 40,
+          "count": 41,
           "averageRating": 3.5
         }
       ],
@@ -41672,47 +41693,47 @@
           "slug": "barbershop"
         },
         {
-          "n": 110,
+          "n": 111,
           "kind": "latest",
-          "date": "2026-12-28",
-          "title": "The Hunger Games: Sunrise on the Reaping",
+          "date": "2026-12-29",
+          "title": "Dune: Part Three",
           "year": "2026",
           "rating": 3.5,
-          "url": "https://letterboxd.com/nichtlegacy/film/the-hunger-games-sunrise-on-the-reaping/",
+          "url": "https://letterboxd.com/nichtlegacy/film/dune-part-three/",
           "reviewed": false,
           "reviewUrl": null,
-          "filmUid": "film:1182692",
-          "lid": "NCIM",
-          "slug": "the-hunger-games-sunrise-on-the-reaping"
+          "filmUid": "film:1057461",
+          "lid": "ImWe",
+          "slug": "dune-part-three"
         }
       ]
     }
   },
   "allTime": {
     "scope": "all",
-    "films": 806,
-    "entries": 872,
-    "distinctFilms": 752,
+    "films": 807,
+    "entries": 873,
+    "distinctFilms": 753,
     "firstEntry": "2020-07-03",
-    "lastEntry": "2026-12-28",
-    "spanDays": 2370,
-    "daysActive": 636,
+    "lastEntry": "2026-12-29",
+    "spanDays": 2371,
+    "daysActive": 637,
     "multiFilmDays": 178,
     "rewatches": 137,
     "liked": 89,
-    "rated": 872,
+    "rated": 873,
     "releaseBreakdown": {
-      "sameYear": 78,
+      "sameYear": 79,
       "older": 794,
       "other": 0
     },
     "watchBreakdown": {
-      "firstWatches": 735,
+      "firstWatches": 736,
       "rewatches": 137
     },
     "reviewBreakdown": {
       "reviewed": 1,
-      "notReviewed": 871
+      "notReviewed": 872
     },
     "averageRating": 3.3,
     "perDay": 0.37,
@@ -41766,14 +41787,14 @@
       },
       {
         "year": 2026,
-        "films": 110,
-        "days": 89
+        "films": 111,
+        "days": 90
       }
     ],
     "perWeekday": [
       140,
       123,
-      107,
+      108,
       105,
       116,
       130,
@@ -41791,7 +41812,7 @@
       57,
       77,
       73,
-      83
+      84
     ],
     "monthSeries": [
       {
@@ -42104,7 +42125,7 @@
       },
       {
         "month": "2026-12",
-        "count": 6
+        "count": 7
       }
     ],
     "weekSeries": [],
@@ -42131,7 +42152,7 @@
       },
       {
         "rating": 3.5,
-        "count": 195
+        "count": 196
       },
       {
         "rating": 4,
@@ -42186,7 +42207,7 @@
       {
         "decade": 2020,
         "label": "2020s",
-        "count": 156,
+        "count": 157,
         "averageRating": 3.5
       }
     ],
@@ -43071,18 +43092,18 @@
         "slug": "muppets-from-space"
       },
       {
-        "n": 872,
+        "n": 873,
         "kind": "latest",
-        "date": "2026-12-28",
-        "title": "The Hunger Games: Sunrise on the Reaping",
+        "date": "2026-12-29",
+        "title": "Dune: Part Three",
         "year": "2026",
         "rating": 3.5,
-        "url": "https://letterboxd.com/nichtlegacy/film/the-hunger-games-sunrise-on-the-reaping/",
+        "url": "https://letterboxd.com/nichtlegacy/film/dune-part-three/",
         "reviewed": false,
         "reviewUrl": null,
-        "filmUid": "film:1182692",
-        "lid": "NCIM",
-        "slug": "the-hunger-games-sunrise-on-the-reaping"
+        "filmUid": "film:1057461",
+        "lid": "ImWe",
+        "slug": "dune-part-three"
       }
     ]
   }
