@@ -6,7 +6,7 @@
     2026,
     2025
   ],
-  "generatedAt": "2026-12-30T05:33:52.390Z",
+  "generatedAt": "2026-12-31T05:36:09.111Z",
   "meta": {
     "weekStart": "sunday",
     "minYear": 2025,
@@ -24768,35 +24768,21 @@
     }
   ],
   "onThisDay": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "films": [
       {
-        "date": "2025-12-30",
-        "title": "Soloalbum",
-        "year": "2003",
-        "rating": 2.5,
-        "rewatch": false,
-        "liked": false,
-        "url": "https://letterboxd.com/nichtlegacy/film/soloalbum/",
-        "reviewed": false,
-        "reviewUrl": null,
-        "filmUid": "film:47297",
-        "lid": "1Z2y",
-        "slug": "soloalbum"
-      },
-      {
-        "date": "2024-12-30",
-        "title": "Jay and Silent Bob Strike Back",
-        "year": "2001",
+        "date": "2024-12-31",
+        "title": "There's Something About Mary",
+        "year": "1998",
         "rating": 3,
         "rewatch": false,
         "liked": false,
-        "url": "https://letterboxd.com/nichtlegacy/film/jay-and-silent-bob-strike-back/",
+        "url": "https://letterboxd.com/nichtlegacy/film/theres-something-about-mary/",
         "reviewed": false,
         "reviewUrl": null,
-        "filmUid": "film:50355",
-        "lid": "26ZM",
-        "slug": "jay-and-silent-bob-strike-back"
+        "filmUid": "film:51573",
+        "lid": "2aae",
+        "slug": "theres-something-about-mary"
       }
     ]
   },
