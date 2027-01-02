@@ -6,7 +6,7 @@
     2027,
     2026
   ],
-  "generatedAt": "2027-01-01T05:55:57.325Z",
+  "generatedAt": "2027-01-02T05:25:09.396Z",
   "meta": {
     "weekStart": "sunday",
     "minYear": 2026,
@@ -11898,63 +11898,49 @@
     }
   ],
   "onThisDay": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "films": [
       {
-        "date": "2026-01-01",
-        "title": "Ants in the Pants",
-        "year": "2000",
-        "rating": 3,
-        "rewatch": false,
-        "liked": false,
-        "url": "https://letterboxd.com/nichtlegacy/film/ants-in-the-pants/",
-        "reviewed": false,
-        "reviewUrl": null,
-        "filmUid": "film:47120",
-        "lid": "1YA0",
-        "slug": "ants-in-the-pants"
-      },
-      {
-        "date": "2026-01-01",
-        "title": "Holmes & Watson",
-        "year": "2018",
+        "date": "2026-01-02",
+        "title": "Ants in the Pants 2",
+        "year": "2002",
         "rating": 2.5,
         "rewatch": false,
         "liked": false,
-        "url": "https://letterboxd.com/nichtlegacy/film/holmes-watson/",
+        "url": "https://letterboxd.com/nichtlegacy/film/ants-in-the-pants-2/",
         "reviewed": false,
         "reviewUrl": null,
-        "filmUid": "film:359983",
-        "lid": "f6tM",
-        "slug": "holmes-watson"
+        "filmUid": "film:47028",
+        "lid": "1Yla",
+        "slug": "ants-in-the-pants-2"
       },
       {
-        "date": "2024-01-01",
-        "title": "Spider-Man: Far From Home",
-        "year": "2019",
-        "rating": 4,
+        "date": "2025-01-02",
+        "title": "Monsters, Inc.",
+        "year": "2001",
+        "rating": 3.5,
         "rewatch": false,
         "liked": true,
-        "url": "https://letterboxd.com/nichtlegacy/film/spider-man-far-from-home/",
+        "url": "https://letterboxd.com/nichtlegacy/film/monsters-inc/",
         "reviewed": false,
         "reviewUrl": null,
-        "filmUid": "film:362977",
-        "lid": "fegG",
-        "slug": "spider-man-far-from-home"
+        "filmUid": "film:51535",
+        "lid": "2a46",
+        "slug": "monsters-inc"
       },
       {
-        "date": "2024-01-01",
-        "title": "Hardcore Henry",
-        "year": "2015",
-        "rating": 3,
+        "date": "2025-01-02",
+        "title": "Bad Teacher",
+        "year": "2011",
+        "rating": 1.5,
         "rewatch": false,
         "liked": false,
-        "url": "https://letterboxd.com/nichtlegacy/film/hardcore-henry/",
+        "url": "https://letterboxd.com/nichtlegacy/film/bad-teacher/",
         "reviewed": false,
         "reviewUrl": null,
-        "filmUid": "film:252444",
-        "lid": "aAIM",
-        "slug": "hardcore-henry"
+        "filmUid": "film:13439",
+        "lid": "yXA",
+        "slug": "bad-teacher"
       }
     ]
   },
